@@ -1,0 +1,30 @@
+{
+  "typ": "tag",
+  "datum": "2026-11-30",
+  "top": [
+    {"titel": "Versicherer verschlafen das Altersvorsorgedepot", "kurz": "Im Test bot kein Versicherer eine Beratung zum neuen Depot an – Riester-Kunden warten auf Ansprache.", "anker": "avd-versicherer"},
+    {"titel": "DAX erholt sich: wieder über der 200-Tage-Linie", "kurz": "Nach dem Viermonatstief startet der DAX mit rund 25.600 Punkten in die Woche.", "anker": "dax-woche"},
+    {"titel": "Zinsentscheidungen im Dezember im Blick", "kurz": "Fed und EZB könnten laut Marktbeobachtern die Zinsen um 0,25 Prozentpunkte erhöhen.", "anker": "zinsen-dezember"}
+  ],
+  "kennzahlen": [
+    {"name": "DAX", "wert": "25.441", "stand": "Schluss 27.11. · +0,9 % (Woche +2,6 %)", "quelle_name": "Der Aktionär", "quelle_url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/der-aktionaer-wochenradar-30-november-bis-6-dezember-2026-20454014.html"},
+    {"name": "Bauzins 10 J.", "wert": "ca. 3,98–4,51 %", "stand": "Spanne laut Dr. Klein, Stand 29.11.", "quelle_name": "Dr. Klein", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
+  ],
+  "kennzahlen_hinweis": "MSCI World, EZB-Einlagensatz, Inflation DE und Bund 10 J. fehlen heute: kein frisch belegter Wert gefunden. Die vorläufige Inflationszahl für November veröffentlicht das Statistische Bundesamt heute um 14 Uhr (Oktober zuletzt 2,8 %).",
+  "rubriken": [
+    {"titel": "Das Wichtigste heute", "meldungen": [
+      {"id": "avd-versicherer", "titel": "Altersvorsorgedepot: Versicherer überlassen Banken das Feld", "text": ["Zwei Studien von Versicherungsforen Leipzig und Skopos zeigen: Bei Testanfragen zwischen Anfang Oktober und Anfang November bot kein Versicherer eine Beratung zum Altersvorsorgedepot an. Bei 7 von 14 Gesellschaften kam nicht einmal ein Erstkontakt zustande, Online-Banken und Neobroker blieben dagegen alle im Gespräch.", "Bei den Riester-Kunden wünschen sich 81 % eine verständliche Erklärung, 77 % erwarten, dass der Anbieter auf sie zukommt, 54 % wollen persönliche Beratung. Rund drei Viertel sind offen für andere Anbieter. 65 % bevorzugen eine Beitragsgarantie."], "beratung": "Riester-Kunden aktiv anschreiben und anrufen: Das Depot startet am 1.1.2027, die Kunden warten auf genau diese Erklärung – und Garantie-Wünsche gehören mit ins Gespräch.",
+       "quellen": [{"name": "Pfefferminzia", "datum": "27.11.2026", "url": "https://pfefferminzia.de/vorsorge/altersvorsorgedepot-versicherer-ueberlassen-konkurrenz-das-feld"}, {"name": "cash-online", "datum": "27.11.2026", "url": "https://www.cash-online.de/a/riester-kunden-warten-auf-ansprache-versicherer-bleiben-beim-altersvorsorgedepot-stumm-731741/"}]},
+      {"id": "dax-woche", "titel": "DAX erholt sich vom Viermonatstief", "text": ["Der DAX schloss die Vorwoche mit 25.441 Punkten und einem Wochenplus von 2,6 %. Zum Wochenstart lag er laut dpa-AFX bei rund 25.600 Punkten und damit wieder über der 200-Tage-Linie. Das Rekordhoch von knapp über 27.000 Punkten aus der ersten Novemberhälfte ist noch weit weg.", "Ein Analyst warnt, eine freundliche Feiertagswoche sei kein verlässliches Signal für eine Weihnachtsrally."], "beratung": "Für verunsicherte Kunden: Schwankungen gehören dazu, ein regelmäßiger Sparplan nimmt die Entscheidung über den „richtigen“ Einstiegszeitpunkt ab.",
+       "quellen": [{"name": "ARIVA (dpa-AFX)", "datum": "30.11.2026", "url": "https://www.ariva.de/news/wochenausblick-dax-anleger-hoffen-dank-erholung-wieder-auf-12224023"}, {"name": "Der Aktionär", "datum": "30.11.2026", "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/der-aktionaer-wochenradar-30-november-bis-6-dezember-2026-20454014.html"}]},
+      {"id": "zinsen-dezember", "titel": "Fed und EZB: Zinserhöhung im Dezember erwartet", "text": ["Die US-Notenbank Fed entscheidet am 9. Dezember, die EZB gut eine Woche später. Die Märkte rechnen laut dpa-AFX bei beiden mit einer Erhöhung um 0,25 Prozentpunkte. Wichtiger als der Schritt selbst gelten die Hinweise auf den weiteren Zinspfad.", "In dieser Woche stehen außerdem Inflationszahlen der Eurozone und der US-Arbeitsmarktbericht am Freitag an."], "beratung": "Gesprächsaufhänger für Baufinanzierung und Tagesgeld: Steigende Zinsen helfen Sparern, verteuern aber Kredite – wer eine Anschlussfinanzierung plant, sollte jetzt vergleichen.",
+       "quellen": [{"name": "ARIVA (dpa-AFX)", "datum": "30.11.2026", "url": "https://www.ariva.de/news/wochenausblick-dax-anleger-hoffen-dank-erholung-wieder-auf-12224023"}]}
+    ]},
+    {"titel": "Was deine Kunden gerade lesen", "meldungen": [
+      {"id": "kfz-frist", "titel": "Kfz-Versicherung: Kündigungsfrist endet heute", "text": ["Für viele Autofahrer endet heute, am 30. November, die reguläre Kündigungsfrist der Kfz-Versicherung. Entscheidend ist, dass die Kündigung beim Versicherer ankommt, nicht wann sie abgeschickt wurde.", "Wer die Frist verpasst, hat bei einer Beitragserhöhung meist ein Sonderkündigungsrecht von einem Monat ab Zugang der Mitteilung. Den alten Vertrag sollte man erst kündigen, wenn der neue Schutz sicher ist."], "beratung": "Kunden, die über steigende Kfz-Beiträge klagen, an das Sonderkündigungsrecht erinnern und beim Wechsel auch auf Leistungen statt nur auf den Preis schauen. (Hinweis: Artikel vom 4.11., Stichtag ist heute.)",
+       "quellen": [{"name": "Stuttgarter Zeitung (dpa)", "datum": "04.11.2026", "url": "https://www.stuttgarter-zeitung.de/panorama/kfz-versicherung-kuendigen-diese-frist-sollten-autofahrer-nicht-verpassen-79662932.html"}]}
+    ]}
+  ],
+  "aufhaenger": ["„Ab 1. Januar gibt es das Altersvorsorgedepot – Ihr Riester-Vertrag läuft weiter, aber wir schauen gemeinsam, ob sich ein Wechsel für Sie lohnt.“"],
+  "fusszeile": "Zusammengestellt am 30.11.2026. Wenige frische Meldungen am Wochenanfang (Quellen höchstens 3 Tage alt, außer Kfz-Erinnerung). Keine neuen tecis-/Swiss-Life-Meldungen gefunden."
+}
