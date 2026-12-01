@@ -1,0 +1,223 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-01",
+ "top": [
+  {
+   "titel": "Riester nach altem Recht: Frist endet am 31.12.",
+   "kurz": "Wer noch einen Riester-Vertrag braucht, muss Abschluss und Beitrag noch 2026 erledigen.",
+   "anker": "riester-frist"
+  },
+  {
+   "titel": "Inflation sinkt im November auf 2,6 %",
+   "kurz": "Der Tankrabatt dämpft die Teuerung, nach dem Jahreswechsel könnte sie wieder über 3 % steigen.",
+   "anker": "inflation-nov"
+  },
+  {
+   "titel": "Streit um Bestandsprovision beim Altersvorsorgedepot",
+   "kurz": "Der GDV will Vertriebskosten auf übertragene Riester-Guthaben verbieten.",
+   "anker": "bestandsprovision"
+  }
+ ],
+ "kennzahlen": [
+  {
+   "name": "DAX",
+   "wert": "25.374",
+   "stand": "Schluss 30.11. · −0,3 % (November −1,7 %)",
+   "quelle_name": "finanzen.net",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-16094333"
+  },
+  {
+   "name": "Inflation DE",
+   "wert": "2,6 %",
+   "stand": "November, vorläufig · Oktober 2,8 %",
+   "quelle_name": "finanzen.net",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-16094333"
+  }
+ ],
+ "kennzahlen_hinweis": "MSCI World, EZB-Einlagensatz, Bauzins 10 J. und Bund 10 J. fehlen heute: kein frisch belegter Wert gefunden (letzter gefundener Bauzins: 4,42 % bei Interhyp, Stand 15.10.). Die Inflationszahl stammt aus einem Börsenbericht; die Destatis-Mitteilung konnte nicht direkt geprüft werden.",
+ "rubriken": [
+  {
+   "titel": "Das Wichtigste heute",
+   "meldungen": [
+    {
+     "id": "riester-frist",
+     "titel": "Riester-Vertrag nach altem Recht nur noch bis Jahresende",
+     "text": [
+      "Wer noch keinen Riester-Vertrag hat, kann die alte Förderung nur noch bis 31. Dezember 2026 sichern. Betroffen sind etwa Eltern in der Kindererziehungszeit, Minijobber, Alleinerziehende und Teilzeitkräfte mit niedrigem Einkommen.",
+      "Der Vertrag muss 2026 ausgestellt sein und der Mindesteigenbeitrag (mindestens 60 Euro Sockelbetrag) bis 31.12. beim Anbieter eingehen. Viele Versicherer nehmen Anträge nur bis Mitte Dezember an. Bestandskunden mit Vertrag vor 2027 müssen nichts tun."
+     ],
+     "beratung": "Kunden mit kleinem Einkommen und Kindern jetzt gezielt ansprechen und vor dem Antrag klären, ob der Tarif noch angenommen wird. (Hinweis: Artikel vom 20.11., Frist läuft jetzt knapp.)",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "20.11.2026",
+       "url": "https://www.pfefferminzia.de/vorsorge/wer-jetzt-noch-einen-riester-vertrag-nach-altem-recht-braucht/"
+      }
+     ]
+    },
+    {
+     "id": "inflation-nov",
+     "titel": "Inflation im November niedriger als erwartet",
+     "text": [
+      "Die deutsche Inflation lag im November laut Börsenbericht bei 2,6 % (Oktober: 2,8 %). Hauptgrund ist der Tankrabatt.",
+      "Commerzbank-Chefvolkswirt Krämer rechnet damit, dass die Rate wieder über 3 % steigt, sobald der Rabatt nach dem Jahreswechsel ausläuft."
+     ],
+     "beratung": "Gesprächsaufhänger zum Kaufkraftverlust: Wer Geld nur auf dem Konto hält, verliert real – Tagesgeld, Sparplan und Rücklagen-Check besprechen.",
+     "quellen": [
+      {
+       "name": "finanzen.net (dpa-AFX)",
+       "datum": "30.11.2026",
+       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-16094333"
+      }
+     ]
+    },
+    {
+     "id": "bestandsprovision",
+     "titel": "GDV will Kosten auf übertragene Riester-Guthaben verbieten",
+     "text": [
+      "Der Versichererverband GDV unterstützt in einer Stellungnahme zur neuen Kostenverordnung ein Verbot, Abschluss- und Vertriebskosten auf übertragene geförderte Guthaben zu erheben. Erlaubt wäre nur eine einmalige Verwaltungsgebühr von bis zu 150 Euro.",
+      "Offen ist, ob laufende Betreuung durch Berater als Vertrieb oder Verwaltung gilt. Die Vermittlerverbände AfW und BVK fordern, laufende Vergütung für Beratung nach einem Wechsel zu erhalten."
+     ],
+     "beratung": "Vergütung und Nachbetreuung nach Depot-Wechseln transparent erklären – Kunden sollen wissen, warum Beratung nach dem Wechsel weiter wichtig ist.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "23.11.2026",
+       "url": "https://www.pfefferminzia.de/vertrieb/altersvorsorgedepot-bestandsprovision-nach-vertragswechsel/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altersvorsorge & Rente",
+   "meldungen": [
+    {
+     "id": "grenzgaenger",
+     "titel": "Altersvorsorgedepot: Förderlücken bei Grenzgängern",
+     "text": [
+      "Wer in der Schweiz arbeitet und in Deutschland wohnt, hat 2027 womöglich keinen eigenen Zulagenanspruch, weil die deutsche Rentenversicherungspflicht fehlt. Über den pflichtversicherten Ehepartner ist eine Zulage möglich, aber auf 175 Euro gedeckelt.",
+      "Auch die Kinderzulage kann entfallen, wenn kein deutsches Kindergeld festgesetzt wird."
+     ],
+     "beratung": "Bei Kunden mit Schweiz-Bezug jeden Förderbaustein einzeln prüfen und Riester-Verträge nicht kündigen, sondern nur übertragen.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "26.11.2026",
+       "url": "https://www.pfefferminzia.de/vorsorge/diese-foerderluecken-bei-grenzgaengern-sollten-berater-kennen/"
+      }
+     ]
+    },
+    {
+     "id": "fruehstart",
+     "titel": "Frühstart-Rente: 10 Euro pro Kind ab 2027",
+     "text": [
+      "Der Bundestag hat die Frühstart-Rente am 16.10. beschlossen; der Bundesrat soll laut Ratgeberseiten am 20.11. zugestimmt haben (nur sekundär belegt). Der Staat zahlt 10 Euro monatlich pro Kind, zunächst ab Jahrgang 2020, Start 1.1.2027.",
+      "Eltern und Großeltern können laut Quellen bis zu 6.840 Euro pro Jahr zusätzlich einzahlen."
+     ],
+     "beratung": "Familienkunden fragen: Wer zahlt zusätzlich ein? Großeltern als Zielgruppe für Kinderdepot-Gespräche nutzen.",
+     "quellen": [
+      {
+       "name": "Bundestag",
+       "datum": "16.10.2026",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-fruehstartrente-1223624"
+      },
+      {
+       "name": "transparent-beraten.de",
+       "datum": "2026",
+       "url": "https://www.transparent-beraten.de/altersvorsorgedepot/fruehstart-rente/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Versicherungen",
+   "meldungen": [
+    {
+     "id": "rechtsschutz",
+     "titel": "Rechtsschutz: Kunden fühlen sich weniger gebunden",
+     "text": [
+      "Laut MSR-Consulting-Studie sinken Zufriedenheit (253 statt 257 Punkte) und Kundenbindung (266 Punkte, im zweiten Jahr rückläufig). Der Anteil langer Schadenfälle (über zwei Wochen) hat sich von 8 auf 16 % verdoppelt.",
+      "Der persönliche Betreuer bleibt wichtig: Er entscheidet in 42 % der Fälle über den Abschluss, die Homepage nur in 13 %."
+     ],
+     "beratung": "Bestehende Rechtsschutz-Policen bei Kunden prüfen: Selbstbeteiligung, Wartezeiten und Schadenabwicklung ansprechen.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "27.11.2026",
+       "url": "https://www.pfefferminzia.de/mobilitaet/rechtsschutzfall-wird-zum-knackpunkt-in-der-kundenbeziehung/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Geldanlage & Märkte",
+   "meldungen": [
+    {
+     "id": "dax-nov",
+     "titel": "DAX beendet November im Minus",
+     "text": [
+      "Der DAX schloss am 30.11. bei 25.374 Punkten (−0,27 %), im Monat verlor er rund 1,7 %. Das Rekordhoch von knapp über 27.000 Punkten aus der Monatsmitte ist weit entfernt.",
+      "Höhere Importpreise und schwache Einzelhandelsumsätze nährten Sorgen vor einer Stagflation; Anleger hoffen auf einen saisonal starken Dezember."
+     ],
+     "beratung": "Für nervöse Kunden: Rücksetzer gehören dazu – regelmäßiges Sparen über Jahre glättet den Einstiegszeitpunkt.",
+     "quellen": [
+      {
+       "name": "finanzen.net (dpa-AFX)",
+       "datum": "30.11.2026",
+       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-16094333"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Recht, Regulierung & Politik",
+   "meldungen": [
+    {
+     "id": "avd-werbung",
+     "titel": "Verbraucherzentrale stoppt irreführende Depot-Werbung",
+     "text": [
+      "Die Verbraucherzentrale Baden-Württemberg hat finanzen.net wegen Werbung für das Altersvorsorgedepot beanstandet. Aussagen wie „Jeder Tag Verzögerung ist ein Tag ohne Förderung“ seien falsch; eine Depoteröffnung begründet noch keinen Zulagenanspruch. Das Portal gab eine Unterlassungserklärung ab.",
+      "Der Verband BVK mahnte zudem Scalable Capital wegen Werbung zu möglichen Monatsauszahlungen ab."
+     ],
+     "beratung": "Kunden, die unter Zeitdruck gesetzt werden, beruhigen: Das Depot startet 1.1.2027, ein Abschluss ist laut Verbraucherzentrale auch noch länger möglich.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale BW",
+       "datum": "19.11.2026",
+       "url": "https://www.verbraucherzentrale-bawue.de/pressemitteilungen/irrefuehrende-foerderwerbung-zum-altersvorsorgedepot-gestoppt-127319"
+      },
+      {
+       "name": "procontra",
+       "datum": "2026",
+       "url": "https://www.procontra-online.de/altersvorsorge/artikel/irrefuehrende-avd-werbung-verbraucherzentrale-geht-gegen-anbieter-vor"
+      }
+     ]
+    },
+    {
+     "id": "jahresende",
+     "titel": "Fristen zum Jahresende für Rentner und Pflegebedürftige",
+     "text": [
+      "Der Verhinderungs- und Kurzzeitpflege-Jahresbetrag (bis 3.539 Euro ab Pflegegrad 2) kann nicht ins nächste Jahr übertragen werden. Wer die Teilrente senken will, muss den Antrag bis 31.12. stellen. Eine freiwillige Steuererklärung für 2022 ist noch bis Jahresende möglich.",
+      "Die Angaben stammen aus einem Verbraucherratgeber; Details bitte bei der Rentenversicherung prüfen."
+     ],
+     "beratung": "Pflegende Angehörige und Rentner in der Kundschaft an die Jahresend-Fristen erinnern.",
+     "quellen": [
+      {
+       "name": "echo24",
+       "datum": "2026",
+       "url": "https://www.echo24.de/leben/verbraucher/fristen-fuer-rentner-im-dezember-krankengeld-pflege-und-rente-zr-94610774.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aufhaenger": [
+  "„Bis zum 31. Dezember können Sie sich die alte Riester-Förderung noch sichern – lassen Sie uns diese Woche prüfen, ob das für Ihre Familie Sinn ergibt.“"
+ ],
+ "fusszeile": "Zusammengestellt am 01.12.2026. Heute gab es nur wenige taufrische Meldungen; mehrere Beiträge sind älter als drei Tage (Datum jeweils angegeben), aber für die Beratung weiter aktuell. Keine neuen tecis-/Swiss-Life-Meldungen gefunden."
+}
