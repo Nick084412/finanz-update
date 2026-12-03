@@ -1,0 +1,29 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-03",
+ "top": [
+  {"titel": "Koalition vor Einigung bei der Rente mit 63", "kurz": "Der Vorsprung für langjährig Versicherte soll bis 2047 schrittweise auf 12 Monate sinken.", "anker": "rente-63"},
+  {"titel": "Kinderzulage im Altersvorsorgedepot: bis 300 Euro je Kind", "kurz": "Schon 25 Euro im Monat reichen für die volle Zulage – ausgezahlt wird aber erst ab 65 an die Eltern.", "anker": "kinderzulage"},
+  {"titel": "Bauzinsen bei rund 4,3 %, EZB-Sitzung am 17.12.", "kurz": "Zehnjährige Darlehen kosten laut Interhyp rund 4,3 %, Bundesanleihe bei 3,32 %.", "anker": "bauzinsen"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.801", "stand": "Schluss 02.12. · +0,95 %", "quelle_name": "ARIVA (dpa-AFX)", "quelle_url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284"},
+  {"name": "Bund 10 J.", "wert": "3,32 %", "stand": "Stand 02.12.", "quelle_name": "aktiencheck (Interhyp)", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"},
+  {"name": "Bauzins 10 J.", "wert": "ca. 4,3 %", "stand": "Stand 02.12. (Interhyp, je nach Anbieter 4,1–4,6 %)", "quelle_name": "aktiencheck (Interhyp)", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, EZB-Einlagensatz und Inflation fehlen heute: kein frisch belegter Wert aus einer geprüften Quelle. Nächste EZB-Sitzung: 17.12.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "rente-63", "titel": "Rentenreform: Koalition vor Einigung bei der Rente mit 63", "text": ["Nach Medienberichten hat sich die Koalition wohl auf eine deutliche Einschränkung der abschlagsfreien Frührente nach 45 Beitragsjahren geeinigt. Der Vorsprung für langjährig Versicherte soll von 24 Monaten bis 2030 schrittweise auf 12 Monate bis 2047 sinken.", "Unionsfraktionschef Thorsten Frei sprach im ZDF von der „Zielgeraden“. Die Einigung steht unter Finanzvorbehalt; der Gesetzentwurf soll noch in diesem Jahr ins Kabinett."], "beratung": "Kunden, die früh in Rente gehen wollen, jetzt auf die Versorgungslücke ansprechen – die Pläne sind aber noch nicht beschlossen.", "quellen": [{"name": "Personalwirtschaft", "datum": "02.12.2026", "url": "https://personalwirtschaft.de/news/arbeitsrecht/rentenreform-koalition-schraenkt-rente-mit-63-deutlich-ein-212012"}]},
+   {"id": "kinderzulage", "titel": "Kinderzulage im Altersvorsorgedepot: Was Eltern wissen müssen", "text": ["Ab 1. Januar 2027 gibt es im Altersvorsorgedepot eine Kinderzulage von bis zu 300 Euro pro Kind und Jahr: ein Euro Zulage je eingezahltem Euro Eigenbeitrag. Bei 25 Euro im Monat ist der Höchstbetrag erreicht.", "Die Zulage gibt es nur, solange Kindergeld fließt. Sie wird dem Vertrag des Elternteils gutgeschrieben, nicht einem Konto des Kindes, und frühestens ab 65 der vertragschließenden Person ausgezahlt."], "beratung": "Eltern erklären: Die Kinderzulage ist kein Sparplan für das Kind, sondern ein Baustein für die eigene Altersvorsorge.", "quellen": [{"name": "Pfefferminzia", "datum": "02.12.2026", "url": "https://www.pfefferminzia.de/branche/kinderzulage-im-altersvorsorgedepot-was-berater-eltern-erklaeren-sollten/"}]}
+  ]},
+  {"titel": "Geldanlage & Märkte", "meldungen": [
+   {"id": "dax-erholung", "titel": "DAX setzt Erholung fort", "text": ["Der DAX schloss am 2.12. bei 25.801 Punkten (+0,95 %) und liegt wieder über seiner 50-Tage-Linie. Schwache US-Arbeitsmarktdaten nahmen Sorgen vor weiteren Zinserhöhungen etwas.", "Belastend wirkten steigende Ölpreise nach Angriffen auf Tanker im Persischen Golf. Airbus gewann 6,4 %, Versicherer wie Munich Re gaben nach einer Goldman-Studie zu schwachen Rückversicherungspreisen nach."], "beratung": "Nach dem schwachen November zeigen: Erholungen kommen oft unangekündigt – wer den Sparplan durchhält, ist dabei.", "quellen": [{"name": "ARIVA (dpa-AFX)", "datum": "02.12.2026", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284"}]}
+  ]},
+  {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+   {"id": "bauzinsen", "titel": "Bauzinsen: rund 4,3 % für zehn Jahre", "text": ["Laut Interhyp kosten zehnjährige Immobiliendarlehen rund 4,3 %; die zehnjährige Bundesanleihe rentierte am 2.12. bei 3,32 %. Andere Anbieter nennen Topzinsen ab etwa 4,1 %.", "Die nächste EZB-Sitzung ist am 17.12. Chefvolkswirt Philip Lane hält laut Berichten eine Anhebung um 0,25 Punkte für sinnvoll; beschlossen ist noch nichts."], "beratung": "Kunden mit anstehender Anschlussfinanzierung: Forward-Darlehen und Zinssicherung jetzt ansprechen, da weiter steigende Zinsen möglich sind.", "quellen": [{"name": "aktiencheck (Interhyp)", "datum": "02.12.2026", "url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Für jedes Kind gibt es im neuen Altersvorsorgedepot bis zu 300 Euro Zulage im Jahr – schon ab 25 Euro Eigenbeitrag im Monat. Wollen wir mal durchrechnen, was das für Ihre Familie heißt?“"],
+ "fusszeile": "Zusammengestellt am 03.12.2026. Heute wenig frische Fachpresse-Meldungen mit Datum; keine neuen tecis-Meldungen gefunden."
+}
