@@ -1,0 +1,27 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-04",
+ "top": [
+  {"titel": "Rente mit 63: Vorsprung soll schrittweise schrumpfen", "kurz": "Die Koalition steht laut Berichten kurz vor einer Einigung, das Kabinett könnte noch im Dezember beschließen.", "anker": "rente-63-kompromiss"},
+  {"titel": "Altersvorsorgedepot: Manche Anbieter schließen Ältere aus", "kurz": "Altersgrenzen und Mindestlaufzeiten können den Einstieg für Sparer ab Mitte 50 verhindern.", "anker": "avd-altersgrenzen"},
+  {"titel": "DAX tritt auf der Stelle", "kurz": "Sorgen um Cybersicherheit bremsen Finanzwerte, der Index schließt bei 25.813 Punkten.", "anker": "dax-cyber"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.813", "stand": "Schluss 03.12. · +0,04 %", "quelle_name": "ARIVA (dpa-AFX)", "quelle_url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-12229834"},
+  {"name": "Bund 10 J.", "wert": "3,32 %", "stand": "Stand 02.12.", "quelle_name": "aktiencheck (Interhyp)", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"},
+  {"name": "Bauzins 10 J.", "wert": "ca. 4,3 %", "stand": "Stand 02.12. (je nach Anbieter 4,1–4,6 %)", "quelle_name": "aktiencheck (Interhyp)", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, EZB-Einlagensatz und Inflation: heute kein sicher belegter aktueller Wert gefunden, daher weggelassen.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "rente-63-kompromiss", "titel": "Rente mit 63: Vorsprung soll schrittweise schrumpfen", "text": ["Die Koalition will die abschlagsfreie Frührente nach 45 Beitragsjahren nicht abschaffen, aber stufenweise einschränken. Laut Bericht bleibt der Vorsprung bis 2030 bei 24 Monaten, ab 2035 sind es noch 18 und bis 2047 nur noch 12 Monate.", "Die Einigung gilt noch unter Vorbehalt, weil die finanziellen Folgen berechnet werden. Offen ist etwa, ob das Blockmodell der Altersteilzeit wegfällt und Minijobs rentenversicherungspflichtig werden. Das Kabinett könnte den Entwurf laut Berichten am 9. Dezember beschließen, der Bundestag im ersten Quartal 2027."], "beratung": "Kunden mit langer Erwerbsbiografie fragen jetzt nach: Rentenlücke und frühen Ausstieg neu durchrechnen, ohne schon feste Zusagen zu machen.", "quellen": [{"name": "Personalwirtschaft", "datum": "02.12.2026", "url": "https://www.personalwirtschaft.de/news/arbeitsrecht/rentenreform-koalition-schraenkt-rente-mit-63-deutlich-ein-212012/"}, {"name": "Euronews", "datum": "01.12.2026", "url": "https://de.euronews.com/2026/12/01/koalition-einigt-sich-bei-rente-aber-wieder-alles-anders"}]},
+   {"id": "avd-altersgrenzen", "titel": "Altersvorsorgedepot: Manche Anbieter schließen Ältere aus", "text": ["Ab 1. Januar 2027 ersetzt das Altersvorsorgedepot die Riester-Rente für Neuverträge. Laut Finanztip (Stand 27.11.) setzen einige Anbieter aber Grenzen: Helvetia nimmt nur bis 59 Jahre auf, Axa bis 62 Jahre, die Württembergische verlangt sechs Jahre Mindestlaufzeit.", "Direktbanken und Broker wie DKB, Sunrise App und Traders Place nennen drei Jahre Mindestlaufzeit. Quirion, Fidelity und Trading 212 nennen keine zusätzlichen Grenzen, bei Allianz fehlen noch endgültige Angaben."], "beratung": "Bei Kunden ab Mitte 50 früh Einstiegsalter, Mindestlaufzeit und Kosten der Anbieter vergleichen, bevor das Thema im Januar drängt.", "quellen": [{"name": "t-online (nach Finanztip)", "datum": "03.12.2026", "url": "https://t-online.de/finanzen/ratgeber/altersvorsorge/altersvorsorgedepot/id_101559548/altersvorsorgedepot-2027-diese-anbieter-sperren-ue50-sparer-aus.html"}]},
+   {"id": "dax-cyber", "titel": "DAX tritt auf der Stelle", "text": ["Der DAX schloss am Donnerstag bei 25.812,68 Punkten, nur 0,04 % im Plus. Anleger warten auf den US-Arbeitsmarktbericht am Freitag und die US-Zinsentscheidung in der kommenden Woche.", "Finanzwerte gaben nach: Die Sorge, dass KI-Fortschritte Verschlüsselung gefährden könnten, belastete Deutsche Bank (ca. −2,5 %) und Deutsche Börse (ca. −3,5 %). Auch Bitcoin geriet unter Druck."], "beratung": "Kunden, die nach Kursschwankungen fragen: Ruhe bewahren, Sparplan beibehalten und an die langfristige Streuung erinnern.", "quellen": [{"name": "ARIVA (dpa-AFX)", "datum": "03.12.2026", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-12229834"}]}
+  ]},
+  {"titel": "Versicherungen", "meldungen": [
+   {"id": "lv-ergebnisse", "titel": "Lebensversicherer 2025: Ergebnisse gehen weit auseinander", "text": ["Eine Auswertung von V.E.R.S Leipzig zu den 50 größten Lebensversicherern in Deutschland zeigt für 2025 sehr unterschiedliche Ergebnisse bei Neugeschäft und Wirtschaftlichkeit. Details sind hinter einer Bezahlschranke."], "beratung": "Beim Thema Altvertrag oder Neuabschluss lohnt der Blick auf die Stärke des Versicherers, nicht nur auf die Garantiezinsen.", "quellen": [{"name": "Versicherungsmonitor", "datum": "02.12.2026", "url": "https://versicherungsmonitor.de/2026/12/02/so-haben-die-lebensversicherer-2025-abgeschnitten"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Ab Januar gibt es das Altersvorsorgedepot – aber nicht jeder Anbieter nimmt Sparer ab 55 noch auf. Lassen Sie uns schauen, was für Sie passt.“"],
+ "fusszeile": "Zusammengestellt am 04.12.2026. Heute weniger Meldungen, da nur belegte, höchstens drei Tage alte Quellen verwendet wurden. Keine neuen tecis-Meldungen gefunden."
+}
