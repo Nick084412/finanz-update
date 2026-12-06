@@ -1,0 +1,390 @@
+{
+ "typ": "woche",
+ "datum": "2026-12-06",
+ "kw": "KW 49",
+ "top": [
+  {
+   "titel": "Rente mit 63: Koalition einigt sich auf schrittweise Kürzung",
+   "kurz": "Der Vorsprung soll bis 2047 von zwei Jahren auf ein Jahr sinken; das Kabinett soll noch vor Weihnachten entscheiden.",
+   "anker": "rente-63"
+  },
+  {
+   "titel": "EZB dürfte am 17. Dezember die Zinsen anheben",
+   "kurz": "Alle 71 befragten Ökonomen erwarten 2,75 % beim Einlagensatz; die Inflation im Euroraum liegt bei 4,0 %.",
+   "anker": "termin-ezb"
+  },
+  {
+   "titel": "Altersvorsorgedepot: Nur 11 Versicherer bieten volle Garantie",
+   "kurz": "29 von 38 Lebensversicherern starten am 1. Januar 2027 mit einem geförderten Angebot.",
+   "anker": "avd-garantie"
+  },
+  {
+   "titel": "DAX schließt die Woche bei 25.917 Punkten",
+   "kurz": "Zweite Gewinnwoche in Folge, nach schwachen US-Jobdaten ließ die Zinsangst nach.",
+   "anker": "dax-woche"
+  },
+  {
+   "titel": "Riester nach altem Recht: Frist endet am 31. Dezember",
+   "kurz": "Wer noch eine Förderung nach den alten Regeln braucht, muss jetzt handeln.",
+   "anker": "riester-frist"
+  }
+ ],
+ "kennzahlen": [
+  {
+   "name": "DAX",
+   "wert": "25.917",
+   "vorher": "25.441",
+   "stand": "Schluss Fr 04.12. · +0,4 % am Tag, rund +1,9 % auf die Woche",
+   "quelle_name": "ARIVA (dpa-AFX)",
+   "quelle_url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+  },
+  {
+   "name": "EZB-Einlagensatz",
+   "wert": "2,50 %",
+   "vorher": "2,50 %",
+   "stand": "unverändert · nächste Entscheidung 17.12., Anhebung auf 2,75 % erwartet",
+   "quelle_name": "aktiencheck.de",
+   "quelle_url": "https://aktiencheck.de/artikel/ezb-zinserhoehung-am-17-dezember-alle-71-befragten-oekonomen-erwarten-275"
+  },
+  {
+   "name": "Bauzins 10 J.",
+   "wert": "ca. 4,3 %",
+   "vorher": "ca. 4,1–4,6 % (Spanne)",
+   "stand": "Stand 02.12. (Interhyp, je nach Anbieter 4,1–4,6 %)",
+   "quelle_name": "aktiencheck (Interhyp)",
+   "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"
+  },
+  {
+   "name": "Inflation DE",
+   "wert": "2,6 %",
+   "vorher": "2,8 %",
+   "stand": "November, vorläufig (Destatis) · Endwert am 10.12.",
+   "quelle_name": "Destatis",
+   "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+  },
+  {
+   "name": "Bund 10 J.",
+   "wert": "3,32 %",
+   "vorher": "3,26 %",
+   "stand": "Stand 02.12. (Vorwoche: 26.11.)",
+   "quelle_name": "aktiencheck (Interhyp)",
+   "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"
+  }
+ ],
+ "kennzahlen_hinweis": "MSCI World konnte nicht belegt werden und fehlt. Bauzins und Bund-Rendite sind Stände vom 02.12., nicht vom Freitag.",
+ "rubriken": [
+  {
+   "titel": "Altersvorsorge & Rente",
+   "meldungen": [
+    {
+     "id": "rente-63",
+     "titel": "Rente mit 63: Koalition will den Vorsprung schrittweise kürzen",
+     "text": [
+      "Die abschlagsfreie Rente nach 45 Beitragsjahren bleibt grundsätzlich, wird aber eingeschränkt: Bis 2030 bleibt es bei zwei Jahren vor der Regelaltersgrenze, ab 2035 sind es 1,5 Jahre, bis 2047 nur noch ein Jahr.",
+      "Die Einigung ist noch nicht endgültig bestätigt, die finanziellen Folgen werden berechnet. Das Kabinett soll noch vor Weihnachten entscheiden, genannt wird der 16. Dezember. Auch der Plan für eine kapitalgedeckte Zusatzrente nach schwedischem Vorbild soll zunächst nur als Eckpunkte kommen, das Gesetz dazu erst 2027."
+     ],
+     "beratung": "Kunden mit langer Erwerbsbiografie die Rentenlücke neu durchrechnen, aber keine festen Zusagen machen – es ist noch nichts beschlossen.",
+     "quellen": [
+      {
+       "name": "cash-online.de",
+       "datum": "04.12.2026",
+       "url": "https://www.cash-online.de/a/nach-monaten-streit-das-plant-die-koalition-bei-der-rente-mit-63-732463/"
+      },
+      {
+       "name": "Personalwirtschaft",
+       "datum": "02.12.2026",
+       "url": "https://www.personalwirtschaft.de/news/arbeitsrecht/rentenreform-koalition-schraenkt-rente-mit-63-deutlich-ein-212012/"
+      }
+     ]
+    },
+    {
+     "id": "riester-frist",
+     "titel": "Riester nach altem Recht nur noch bis Jahresende",
+     "text": [
+      "Wer noch keinen Riester-Vertrag hat, kann die alte Förderung nur bis 31. Dezember 2026 sichern. Der Vertrag muss 2026 ausgestellt sein und der Mindesteigenbeitrag (mindestens 60 Euro) bis zum 31.12. beim Anbieter eingehen. Viele Versicherer nehmen Anträge nur bis Mitte Dezember an."
+     ],
+     "beratung": "Eltern, Minijobber und Teilzeitkräfte mit kleinem Einkommen jetzt gezielt ansprechen und vorab klären, ob der Tarif noch angenommen wird.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "20.11.2026",
+       "url": "https://www.pfefferminzia.de/vorsorge/wer-jetzt-noch-einen-riester-vertrag-nach-altem-recht-braucht/"
+      }
+     ]
+    },
+    {
+     "id": "avd-garantie",
+     "titel": "Altersvorsorgedepot: Volle Garantie bieten nur 11 Versicherer",
+     "text": [
+      "Laut Erhebung von Franke und Bornberg (Stand 31.10.) wollen 29 von 38 Lebensversicherern zum Start am 1. Januar 2027 ein gefördertes Altersvorsorgedepot anbieten, 8 planen kein Angebot. Alle 29 führen ein Standarddepot mit höchstens 1 % Kosten pro Jahr.",
+      "17 Versicherer wollen mindestens 80 % der Beiträge garantieren, die volle Beitragsgarantie wie bei Riester bieten nur 11. Für sicherheitsorientierte Kunden wird die Auswahl damit deutlich kleiner."
+     ],
+     "beratung": "Bei Kunden mit Garantiewunsch früh klären, welche Anbieter volle Garantie bieten – und Riester-Verträge nicht vorschnell wechseln.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "11.11.2026",
+       "url": "https://www.pfefferminzia.de/vorsorge/altersvorsorgedepot-volle-garantie-bieten-nur-elf-versicherer/"
+      }
+     ]
+    },
+    {
+     "id": "avd-altersgrenzen",
+     "titel": "Altersvorsorgedepot: Manche Anbieter schließen Ältere aus",
+     "text": [
+      "Einige Anbieter setzen Altersgrenzen oder Mindestlaufzeiten, sodass Sparer ab Mitte 50 nicht überall einsteigen können."
+     ],
+     "beratung": "Bei Kunden ab 50 vor der Empfehlung die Aufnahmebedingungen des Anbieters prüfen.",
+     "quellen": [
+      {
+       "name": "t-online (nach Finanztip)",
+       "datum": "03.12.2026",
+       "url": "https://t-online.de/finanzen/ratgeber/altersvorsorge/altersvorsorgedepot/id_101559548/altersvorsorgedepot-2027-diese-anbieter-sperren-ue50-sparer-aus.html"
+      }
+     ]
+    },
+    {
+     "id": "kinderzulage",
+     "titel": "Kinderzulage: bis zu 300 Euro je Kind",
+     "text": [
+      "Ab 1. Januar 2027 gibt es im Altersvorsorgedepot bis zu 300 Euro Kinderzulage pro Kind und Jahr, schon 25 Euro Eigenbeitrag im Monat reichen. Sie wird dem Vertrag des Elternteils gutgeschrieben und frühestens ab 65 ausgezahlt."
+     ],
+     "beratung": "Familien erklären, was 25 Euro im Monat bringen – und dass das Geld langfristig gebunden ist.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "02.12.2026",
+       "url": "https://www.pfefferminzia.de/branche/kinderzulage-im-altersvorsorgedepot-was-berater-eltern-erklaeren-sollten/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Versicherungen",
+   "meldungen": [
+    {
+     "id": "verzinsung-2027",
+     "titel": "Lebensversicherer heben Verzinsung für 2027 an",
+     "text": [
+      "Allianz Leben steigert die Gesamtverzinsung auf 4,1 % (zuvor 3,8 %), die DEVK hebt die laufende Verzinsung auf 2,8 % (2026: 2,4 %). Auch Alte Leipziger und Württembergische erhöhen."
+     ],
+     "beratung": "Bestandskunden mit klassischen Verträgen: Kündigen lohnt meist nicht, ein Vertragscheck schon.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "01.12.2026",
+       "url": "https://www.pfefferminzia.de/branche/vier-versicherer-melden-verzinsung-fuer-2027/"
+      }
+     ]
+    },
+    {
+     "id": "skopos-test",
+     "titel": "Test: Versicherer blocken Anfragen zum Riester-Wechsel",
+     "text": [
+      "Bei Testanfragen bot kein Versicherer eine Beratung zum Altersvorsorgedepot an, bei 7 von 14 kam nicht einmal ein Erstkontakt zustande."
+     ],
+     "beratung": "Das ist die Chance für aktive Beratung: Riester-Kunden von sich aus anschreiben.",
+     "quellen": [
+      {
+       "name": "t-online",
+       "datum": "28.11.2026",
+       "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/altersvorsorgedepot/id_101549024/riester-wechsel-2027-viele-versicherer-blocken-kunden-anfragen-ab.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Geldanlage & Märkte",
+   "meldungen": [
+    {
+     "id": "dax-woche",
+     "titel": "DAX schließt Woche bei 25.917 Punkten",
+     "text": [
+      "Der DAX schloss am Freitag mit 25.917 Punkten (+0,4 %), die zweite Gewinnwoche in Folge. Schwache US-Arbeitsmarktdaten dämpften die Angst vor höheren Zinsen, KI-Sorgen belasteten Technologiewerte. Rheinmetall führte mit +4,6 %, Hochtief war mit −3,3 % Schlusslicht."
+     ],
+     "beratung": "Kunden mit Sparplänen beruhigen: Schwankungen gehören dazu, regelmäßig weiter einzahlen.",
+     "quellen": [
+      {
+       "name": "ARIVA (dpa-AFX)",
+       "datum": "04.12.2026",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+      }
+     ]
+    },
+    {
+     "id": "inflation-nov",
+     "titel": "Inflation sinkt im November auf 2,6 %",
+     "text": [
+      "Destatis schätzt die Teuerung für November auf 2,6 % nach 2,8 % im Oktober. Energie verteuerte sich um 9,6 % (Oktober: 12,7 %), vor allem wegen günstigerer Kraftstoffe. Die Kernrate liegt bei 2,2 %. Im Euroraum lag die Inflation im Oktober dagegen bei 4,0 %."
+     ],
+     "beratung": "Kaufkraftverlust ansprechen: Geld auf dem Konto verliert real an Wert.",
+     "quellen": [
+      {
+       "name": "Destatis",
+       "datum": "30.11.2026",
+       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+      },
+      {
+       "name": "aktiencheck.de",
+       "datum": "03.12.2026",
+       "url": "https://aktiencheck.de/artikel/ezb-zinserhoehung-am-17-dezember-alle-71-befragten-oekonomen-erwarten-275"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Baufinanzierung & Immobilien",
+   "meldungen": [
+    {
+     "id": "bauzinsen",
+     "titel": "Bauzinsen: rund 4,3 % für zehn Jahre",
+     "text": [
+      "Zehnjährige Darlehen kosten laut Interhyp rund 4,3 % (Spanne je nach Anbieter 4,1–4,6 %), die Rendite zehnjähriger Bundesanleihen liegt bei 3,32 %. Vor der EZB-Sitzung sind kurzfristig keine Sprünge zu erwarten."
+     ],
+     "beratung": "Kunden mit Anschlussfinanzierung oder Kaufplänen auf die Zinsentscheidung am 17.12. hinweisen und Zinsbindung prüfen.",
+     "quellen": [
+      {
+       "name": "aktiencheck (Interhyp)",
+       "datum": "02.12.2026",
+       "url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Recht, Regulierung & Politik",
+   "meldungen": [
+    {
+     "id": "ris",
+     "titel": "Verbände fordern Aus für EU-Kleinanlegerstrategie",
+     "text": [
+      "Vermittlerverbände wollen die geplante EU-Kleinanlegerstrategie stoppen, weil sie die Beratung erschweren könnte."
+     ],
+     "beratung": "Entwicklung beobachten – sie betrifft die Vergütung und Dokumentation in der Anlageberatung.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "01.12.2026",
+       "url": "https://www.pfefferminzia.de/vertrieb/verbaende-fordern-kleinanlegerstrategie-in-den-papierkorb/"
+      }
+     ]
+    },
+    {
+     "id": "pflege",
+     "titel": "Bundesrat kritisiert Pflegereform-Entwurf",
+     "text": [
+      "Der Bundesrat äußerte deutliche Kritik an den Pflegeplänen der Regierung."
+     ],
+     "beratung": "Pflegevorsorge bleibt Thema: Kunden an private Absicherung erinnern, bis die Reform klar ist.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "30.11.2026",
+       "url": "https://www.pfefferminzia.de/vorsorge/bundesrat-zerpflueckt-pflegeplaene-der-regierung/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Was deine Kunden gerade lesen",
+   "meldungen": [
+    {
+     "id": "kunden-lesen",
+     "titel": "Rente mit 63 und Riester-Wechsel",
+     "text": [
+      "Kunden fragen aktuell vor allem, ob sie früher in Rente gehen können und ob sie ihren Riester-Vertrag ins Altersvorsorgedepot wechseln sollten."
+     ],
+     "beratung": "Beide Fragen ruhig beantworten: Noch ist nichts beschlossen, und ein Riester-Wechsel ist nicht umkehrbar.",
+     "quellen": [
+      {
+       "name": "cash-online.de",
+       "datum": "04.12.2026",
+       "url": "https://www.cash-online.de/a/nach-monaten-streit-das-plant-die-koalition-bei-der-rente-mit-63-732463/"
+      },
+      {
+       "name": "t-online",
+       "datum": "28.11.2026",
+       "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/altersvorsorgedepot/id_101549024/riester-wechsel-2027-viele-versicherer-blocken-kunden-anfragen-ab.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Ausblick auf die neue Woche",
+   "meldungen": [
+    {
+     "id": "termin-fed",
+     "titel": "Mi 09.12.: Fed-Zinsentscheid",
+     "text": [
+      "Die US-Notenbank entscheidet am 9. Dezember über ihren Leitzins; laut Marktberichten wird eine Anhebung erwartet, sicher ist das nicht."
+     ],
+     "beratung": "Auswirkungen auf Aktien und Zinsen vorab erklären, Kunden bei Schwankungen nicht zu Panikverkäufen drängen.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "03.12.2026",
+       "url": "https://aktiencheck.de/artikel/tagesbilanz-und-ausblick-dax-schliesst-bei-2581268-punkten-welche-termine-bis"
+      }
+     ]
+    },
+    {
+     "id": "termin-inflation",
+     "titel": "Do 10.12.: Endgültige Inflationszahl für November",
+     "text": [
+      "Destatis veröffentlicht die endgültigen Novemberwerte (vorläufig 2,6 %)."
+     ],
+     "beratung": "Zahl für das Gespräch über Kaufkraft und Rücklagen nutzen.",
+     "quellen": [
+      {
+       "name": "Destatis",
+       "datum": "30.11.2026",
+       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+      }
+     ]
+    },
+    {
+     "id": "termin-ezb",
+     "titel": "Danach: EZB-Sitzung am 17.12. – Zinsanhebung erwartet",
+     "text": [
+      "In einer Reuters-Umfrage erwarteten alle 71 Ökonomen eine Anhebung des Einlagensatzes von 2,50 auf 2,75 %. Entschieden wird am 17. Dezember, also erst in der Woche darauf."
+     ],
+     "beratung": "Kunden mit Tagesgeld, Baufinanzierung oder Sparplänen vorbereiten.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "03.12.2026",
+       "url": "https://aktiencheck.de/artikel/ezb-zinserhoehung-am-17-dezember-alle-71-befragten-oekonomen-erwarten-275"
+      }
+     ]
+    },
+    {
+     "id": "termin-webinar",
+     "titel": "08.–10.12.: Pfefferminzia-Webinare zum Altersvorsorgedepot",
+     "text": [
+      "Die Reihe „AVD-startklar“ startet mit drei Terminen vom 8. bis 10. Dezember, u. a. zum Riester-Wechsel (8.12.) und zu Pflichten und Haftungsfallen (9.12.)."
+     ],
+     "beratung": "Gute Gelegenheit, sich vor dem Start am 1.1.2027 fachlich abzusichern.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "2026",
+       "url": "https://www.pfefferminzia.de/vertrieb/weiterbildung/wir-schlauen-sie-zum-thema-altersvorsorgedepot-auf/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aufhaenger": [
+  "„Ab 2027 gibt es für jedes Kind bis zu 300 Euro Zulage im Altersvorsorgedepot – schon ab 25 Euro im Monat. Wollen wir durchrechnen, was das für Ihre Familie heißt?“",
+  "„Die Rente mit 63 soll eingeschränkt werden, beschlossen ist aber noch nichts. Lassen Sie uns Ihre Rentenlücke prüfen, damit Sie für jede Variante gerüstet sind.“",
+  "„Ihr Riester-Vertrag muss nicht sofort gewechselt werden. Bevor Sie entscheiden, schauen wir gemeinsam auf Garantie, Kosten und Förderung.“"
+ ],
+ "fusszeile": "Zusammengestellt am 06.12.2026."
+}
