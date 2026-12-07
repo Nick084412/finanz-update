@@ -1,0 +1,133 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-07",
+ "top": [
+  {
+   "titel": "Pflegereform: Koalition entschärft das Gesetz",
+   "kurz": "Verhinderungspflege kommt zurück, Pflegegrad 1 behält den Entlastungsbetrag bis Mitte 2028.",
+   "anker": "pflegereform-entschaerft"
+  },
+  {
+   "titel": "Riester ins Altersvorsorgedepot: Wechsel erst ab 1.1.2027",
+   "kurz": "Übertrag ist erst ab Januar möglich, Wechselkosten sind gedeckelt.",
+   "anker": "riester-wechsel-2027"
+  },
+  {
+   "titel": "Zinswoche: Fed, US-Inflation und EZB am 17.12.",
+   "kurz": "Für die EZB wird eine Anhebung auf 2,75 % erwartet.",
+   "anker": "zinswoche"
+  }
+ ],
+ "kennzahlen": [
+  {
+   "name": "DAX",
+   "wert": "25.917",
+   "vorher": "25.441",
+   "stand": "Schluss Fr 04.12. · +0,4 % am Tag, rund +1,9 % auf die Woche",
+   "quelle_name": "ARIVA (dpa-AFX)",
+   "quelle_url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+  },
+  {
+   "name": "EZB-Einlagensatz",
+   "wert": "2,50 %",
+   "vorher": "2,50 %",
+   "stand": "unverändert · nächste Entscheidung 17.12., Anhebung auf 2,75 % erwartet",
+   "quelle_name": "aktiencheck.de",
+   "quelle_url": "https://aktiencheck.de/artikel/ezb-zinserhoehung-am-17-dezember-alle-71-befragten-oekonomen-erwarten-275"
+  },
+  {
+   "name": "Bauzins 10 J.",
+   "wert": "ca. 4,3 %",
+   "vorher": "ca. 4,1–4,6 % (Spanne)",
+   "stand": "Stand 02.12. (Interhyp, je nach Anbieter 4,1–4,6 %)",
+   "quelle_name": "aktiencheck (Interhyp)",
+   "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"
+  },
+  {
+   "name": "Inflation DE",
+   "wert": "2,6 %",
+   "vorher": "2,8 %",
+   "stand": "November, vorläufig (Destatis) · Endwert am 10.12.",
+   "quelle_name": "Destatis",
+   "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+  },
+  {
+   "name": "Bund 10 J.",
+   "wert": "3,32 %",
+   "vorher": "3,26 %",
+   "stand": "Stand 02.12. (Vorwoche: 26.11.)",
+   "quelle_name": "aktiencheck (Interhyp)",
+   "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-zehnjaehrige-darlehen-bei-rund-43-prozent-bundesanleihe-bei-332-wie"
+  }
+ ],
+ "kennzahlen_hinweis": "Kennzahlen unverändert vom Wochenrückblick (Stand siehe jeweilige Zeile); heute früh waren keine neueren belegten Werte abrufbar.",
+ "rubriken": [
+  {
+   "titel": "Das Wichtigste heute",
+   "meldungen": [
+    {
+     "id": "pflegereform-entschaerft",
+     "titel": "Pflegereform: Koalition entschärft das Gesetz",
+     "text": [
+      "Union und SPD haben die umstrittene Pflegereform vor der Abstimmung nachgebessert. Die Verhinderungspflege kommt als Leistung zurück, mit Jahresbeträgen je nach Pflegegrad (Pflegegrad 2: 1.100 €, Pflegegrad 3: 1.650 €, Pflegegrad 4: 2.375 €, Pflegegrad 5: bis 3.000 €).",
+      "Wer 2026 in Pflegegrad 1 Anspruch hat, behält den Entlastungsbetrag von 131 € monatlich bis 30.06.2028. Das Pflegegeld für zu Hause Gepflegte ab Pflegegrad 2 steigt zum 01.01.2028 um 9 € im Monat. Der Bundestag soll das Gesetz noch vor Weihnachten beschließen."
+     ],
+     "beratung": "Gutes Thema für Kunden mit pflegebedürftigen Eltern: Zeigen, wie klein die staatlichen Leistungen bleiben, und die Lücke mit Pflegezusatz- oder Vorsorgebausteinen besprechen.",
+     "quellen": [
+      {
+       "name": "ARIVA (dpa-AFX)",
+       "datum": "04.12.2026",
+       "url": "https://www.ariva.de/news/roundup-koalition-entschaerft-umstrittene-pflegereform-12230998"
+      }
+     ]
+    },
+    {
+     "id": "riester-wechsel-2027",
+     "titel": "Riester ins Altersvorsorgedepot: Wechsel erst ab 1.1.2027",
+     "text": [
+      "Laut finanzen.net lässt sich Riester-Guthaben erst ab dem 1. Januar 2027 in ein Altersvorsorgedepot übertragen. Der bisherige Anbieter darf für den Übertrag höchstens 150 € verlangen, der neue Anbieter darf ebenfalls einmalig bis zu 150 € berechnen. Kein Anbieter ist verpflichtet, Riester-Guthaben anzunehmen.",
+      "Bestehende Verträge laufen laut Bundesregierung ohne Änderung weiter, es gibt keine automatische Kündigung."
+     ],
+     "beratung": "Kunden jetzt nicht zum Hektik-Wechsel drängen: Bestandsverträge prüfen, Kosten- und Garantiefragen klären und den Wechsel für Januar vorbereiten.",
+     "quellen": [
+      {
+       "name": "finanzen.net",
+       "datum": "06.12.2026",
+       "url": "https://www.finanzen.net/ratgeber/news/riester-ins-altersvorsorgedepot-was-du-jetzt-klaeren-kannst-06-12-2026-03/"
+      },
+      {
+       "name": "Finanztip",
+       "datum": "ohne Datum",
+       "url": "https://www.finanztip.de/daily/web/vom-riester-vertrag-ins-av-depot-so-funktioniert-der-wechsel/"
+      }
+     ]
+    },
+    {
+     "id": "zinswoche",
+     "titel": "Zinswoche: Fed, US-Inflation und EZB am 17.12.",
+     "text": [
+      "Laut Wochenausblicken stehen in dieser Woche die Fed-Zinsentscheidung (Mittwoch) und die US-Inflationszahlen (Donnerstag) an. Am Markt wird mit einer Zinsanhebung der Fed gerechnet. Die EZB entscheidet am 17.12.; erwartet wird eine Anhebung des Einlagensatzes auf 2,75 %.",
+      "In Deutschland erscheint am 10.12. die endgültige Inflationszahl für November."
+     ],
+     "beratung": "Steigende Zinsen helfen Sparern bei Tages- und Festgeld, verteuern aber Baukredite. Gutes Argument für Kunden mit anstehender Anschlussfinanzierung.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "Woche bis 11.12.2026",
+       "url": "https://aktiencheck.de/artikel/anleihen-woche-bis-11-dezember-fed-am-mittwoch-us-inflation-am-donnerstag-bund"
+      },
+      {
+       "name": "aktiencheck.de",
+       "datum": "KW 50/2026",
+       "url": "https://aktiencheck.de/artikel/boersenwoche-kw-50-fed-us-inflation-haushaltsfrist-und-rentenkabinett-welche"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aufhaenger": [
+  "„Ab Januar können Sie Ihren Riester-Vertrag ins neue Altersvorsorgedepot übertragen. Lassen Sie uns vorher prüfen, ob sich das bei Ihnen lohnt.“"
+ ],
+ "fusszeile": "Zusammengestellt am 07.12.2026. Kurze Ausgabe: Mehrere Quellen waren heute früh nicht abrufbar bzw. ohne belegbares Datum; nur geprüfte Meldungen sind enthalten. Keine neuen tecis-Meldungen gefunden."
+}
