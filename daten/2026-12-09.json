@@ -1,0 +1,24 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-09",
+ "top": [
+  {"titel": "Altersvorsorgedepot: 153 Produkte starten im Januar", "kurz": "Das BZSt hat 155 Verträge zertifiziert, Abschlüsse sind erst ab Januar möglich.", "anker": "av-depot-produkte"},
+  {"titel": "Fed entscheidet heute Abend", "kurz": "Eine Anhebung um 0,25 Punkte auf 4,00–4,25 % gilt als sehr wahrscheinlich.", "anker": "fed-heute"},
+  {"titel": "Dezember-Termine: Zinsen, Inflation, Verfallstag", "kurz": "US-Inflation am 10.12., EZB und ifo am 17.12., Verfallstag am 18.12.", "anker": "dezember-termine"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.799", "stand": "Schluss Mo 07.12. · −0,45 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/zinswoche-und-dezember-termine-fed-am-mittwoch-us-inflation-am-donnerstag-ezb-am"},
+  {"name": "EZB-Einlagensatz", "wert": "2,50 %", "stand": "unverändert · Entscheidung 17.12., Anhebung auf 2,75 % erwartet", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-markt-rechnet-fest-mit-275-prozent-was-bedeutet"},
+  {"name": "Inflation Euroraum", "wert": "3,7 %", "stand": "November, vorläufig · Kernrate 2,4 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-markt-rechnet-fest-mit-275-prozent-was-bedeutet"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Bauzins, Inflation Deutschland (Endwert am 10.12.) und Bund 10 J. ohne neuen belegten Wert; DAX-Schluss vom 08.12. nicht sicher belegt.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "av-depot-produkte", "titel": "Altersvorsorgedepot: 153 Produkte starten im Januar", "text": ["Das Bundeszentralamt für Steuern führt mit Stand 3.12. 155 zertifizierte Altersvorsorgeverträge von 57 Anbietern. Die Allianz verzichtet auf zwei, sodass zum Jahreswechsel 153 in den Vertrieb gehen. Bei der Aktualisierung davor waren es erst 34.", "Die Zertifizierungen gelten ab dem 1. Januar 2027. Abschließen kann man erst ab Januar, werben dürfen die Anbieter aber schon jetzt. Mit dabei sind Lebensversicherer, Banken, Fondsgesellschaften und Neobroker."], "beratung": "Kunden jetzt auf die Produktflut vorbereiten: Welche Kriterien (Kosten, Auswahl, Auszahlphase) zählen, bevor sie ein Angebot unterschreiben?", "quellen": [{"name": "cash-online.de", "datum": "07.12.2026", "url": "https://www.cash-online.de/a/marktstart-des-altersvorsorgedepots-bislang-153-produkte-im-rennen-732638/"}]},
+   {"id": "fed-heute", "titel": "Fed entscheidet heute Abend", "text": ["Die US-Notenbank gibt ihre Entscheidung am Mittwoch um 20:00 Uhr deutscher Zeit bekannt. Der Leitzins liegt bei 3,75–4,00 %. Laut Terminmärkten rechnen rund 92 % mit einer Anhebung um 0,25 Punkte auf 4,00–4,25 %. Das ist eine Markterwartung, keine Ankündigung.", "Zweifel an der Rentabilität großer KI-Investitionen belasten laut Artikel derzeit Technologiewerte."], "beratung": "Bei Kunden mit Tagesgeld oder Festgeld kurz einordnen: Steigende Zinsen helfen Sparern, belasten aber Kreditnehmer.", "quellen": [{"name": "aktiencheck.de", "datum": "08.12.2026", "url": "https://aktiencheck.de/artikel/zinswoche-und-dezember-termine-fed-am-mittwoch-us-inflation-am-donnerstag-ezb-am"}]},
+   {"id": "dezember-termine", "titel": "Dezember-Termine: Zinsen, Inflation, Verfallstag", "text": ["Am 10.12. folgen die US-Verbraucherpreise für November. Am 15.12. kommen die ZEW-Erwartungen, am 17.12. der ifo-Index und die EZB-Entscheidung (14:15 Uhr). Am 18.12. ist großer Verfallstag in Frankfurt.", "Die EZB wird am 17.12. neue Prognosen bis 2029 vorlegen. Am Markt gilt eine Anhebung auf 2,75 % als so gut wie sicher; Bundesbankchef Nagel nannte 2,5 % zuletzt noch „im neutralen Bereich“."], "beratung": "Vor der EZB-Sitzung mit Kunden sprechen, deren Zinsbindung 2027 endet. Die Zinssicherung lässt sich vorher besprechen.", "quellen": [{"name": "aktiencheck.de", "datum": "08.12.2026", "url": "https://aktiencheck.de/artikel/zinswoche-und-dezember-termine-fed-am-mittwoch-us-inflation-am-donnerstag-ezb-am"}, {"name": "aktiencheck.de", "datum": "03.12.2026", "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-markt-rechnet-fest-mit-275-prozent-was-bedeutet"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Ab Januar gibt es über 150 zertifizierte Altersvorsorgedepots. Lassen Sie uns vor dem Abschluss gemeinsam auf Kosten und Auswahl schauen.“"],
+ "fusszeile": "Zusammengestellt am 09.12.2026. Heute wenige neue, belegbare Meldungen. Eine Swiss-Life-Select-Meldung (procontra) war ohne Datum und wurde nicht aufgenommen; keine neuen tecis-Meldungen."
+}
