@@ -1,0 +1,25 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-10",
+ "top": [
+  {"titel": "Fed erhöht Leitzins auf 4,00–4,25 %", "kurz": "Einstimmiger Beschluss, 2027 sind laut Fed-Prognose zwei weitere Erhöhungen möglich.", "anker": "fed-erhoeht"},
+  {"titel": "DAX schließt bei 25.975 Punkten", "kurz": "Plus von 0,8 % vor der Fed-Entscheidung; die Reaktion folgt erst heute.", "anker": "dax-schluss"},
+  {"titel": "Bauzinsen: rund 4 % für 10 Jahre", "kurz": "Ein Vergleichsportal nennt für heute 3,92 % Sollzins bei 10 Jahren Zinsbindung.", "anker": "bauzinsen-heute"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.975", "stand": "Schluss 09.12. · +0,8 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/fed-zinsentscheid-heute-live-ticker-9-dezember-2026"},
+  {"name": "EZB-Einlagensatz", "wert": "2,50 %", "stand": "unverändert · Entscheidung 17.12., Anhebung auf 2,75 % erwartet", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/ezb-zinserhoehung-am-17-dezember-alle-71-befragten-oekonomen-erwarten-275"},
+  {"name": "Inflation Euroraum", "wert": "3,7 %", "stand": "November · Kernrate 2,4 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/euro-inflation-37-prozent-im-november-kerninflation-nur-noch-24-prozent-reicht"},
+  {"name": "Bauzins 10 J.", "wert": "3,92 %", "stand": "Sollzins, effektiv 4,02 % · Stand 10.12.", "quelle_name": "Dr. Klein", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Inflation Deutschland und Bund 10 J. ohne neuen belegten Wert.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "fed-erhoeht", "titel": "Fed erhöht Leitzins auf 4,00–4,25 %", "text": ["Die US-Notenbank hat gestern Abend den Leitzins um 0,25 Punkte angehoben, einstimmig mit 12 zu 0 Stimmen. Es ist die zweite Erhöhung seit September.", "Im Mittel erwarten die Notenbanker Ende 2027 einen Zins von 4,6 %, das entspricht zwei weiteren Erhöhungen. Die US-Börsen blieben nach starken Schwankungen nahezu unverändert."], "beratung": "Kunden mit Tages- oder Festgeld: Zinsen bleiben länger hoch, das hilft Sparern; Kreditnehmern sollte man Zinssicherung früh ansprechen.", "quellen": [{"name": "aktiencheck.de", "datum": "09.12.2026", "url": "https://aktiencheck.de/artikel/fed-zinsentscheid-heute-live-ticker-9-dezember-2026"}]},
+   {"id": "dax-schluss", "titel": "DAX schließt bei 25.975 Punkten", "text": ["Der DAX ging gestern mit einem Plus von 0,8 % aus dem Handel, noch bevor die Fed ihre Entscheidung verkündete. Auf den Beschluss kann der deutsche Markt erst heute reagieren.", "In den USA stieg die Rendite zehnjähriger Staatsanleihen auf 4,94 %, Gold legte um 2 % auf rund 3.872 Dollar zu."], "beratung": "Bei nervösen Depotkunden: Tagesschwankungen rund um Zinsentscheide sind normal, der Sparplan läuft einfach weiter.", "quellen": [{"name": "aktiencheck.de", "datum": "09.12.2026", "url": "https://aktiencheck.de/artikel/fed-zinsentscheid-heute-live-ticker-9-dezember-2026"}]},
+   {"id": "bauzinsen-heute", "titel": "Bauzinsen: rund 4 % für 10 Jahre", "text": ["Laut Dr. Klein liegt der Sollzins für 10 Jahre Zinsbindung am 10.12. bei 3,92 % (effektiv 4,02 %), gerechnet für 350.000 Euro Darlehen. Andere Anbieter nennen je nach Stichtag und Bank 4,1 bis 4,6 %.", "Wüstenrot und Interhyp erwarten für die nächsten Wochen eine Spanne von etwa 4,0 bis 4,5 %."], "beratung": "Vor der EZB-Sitzung am 17.12. Kunden mit auslaufender Zinsbindung auf ein Forward-Darlehen oder Anschlussangebot ansprechen. Die Werte sind keine Angebote.", "quellen": [{"name": "Dr. Klein", "datum": "10.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}, {"name": "Wüstenrot", "datum": "09.12.2026", "url": "https://www.wuestenrot.de/baufinanzierung/zinsentwicklung"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Die Zinsen bleiben vorerst hoch. Lassen Sie uns prüfen, ob Ihr Tagesgeld und Ihre Baufinanzierung dazu passen.“"],
+ "fusszeile": "Zusammengestellt am 10.12.2026. Heute nur wenige belegbare, tagesaktuelle Meldungen. Beiträge zu Altersvorsorgedepot-Kosten und Rentenreform waren ohne sichtbares Datum und wurden nicht aufgenommen; keine neuen tecis-Meldungen."
+}
