@@ -1,0 +1,31 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-11",
+ "top": [
+  {"titel": "DAX verliert 1,4 % auf 25.605 Punkte", "kurz": "Zins- und KI-Sorgen drückten den Markt, die US-Notenbank stellt zwei weitere Erhöhungen für 2027 in Aussicht.", "anker": "dax-minus"},
+  {"titel": "Rentenreform: kein Kabinettsbeschluss vor Weihnachten", "kurz": "Die Regierung will das Gesamtpaket erst 2027 beschließen; der Entwurf sieht spätere Frührente und eine Kopplung an die Lebenserwartung vor.", "anker": "rentenreform-2027"},
+  {"titel": "Cyberangriff auf Munich Re und Ergo", "kurz": "Online-Dienste waren tagelang offline und werden seit dem 7.12. schrittweise wieder hochgefahren.", "anker": "munich-re-cyber"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.605", "stand": "Schluss 10.12. · −1,4 %", "quelle_name": "ad-hoc-news.de", "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-43-prozent-tiefer-wegen-zins-und-ki-sorgen/70663701"},
+  {"name": "EZB-Einlagensatz", "wert": "2,50 %", "stand": "Entscheidung 17.12., Anhebung auf 2,75 % erwartet", "quelle_name": "markteinblicke.de", "quelle_url": "https://markteinblicke.de/135186/2026/12/ezb-zinserhoehung-dezember-2026-bauzinsen-ausblick-2027/"},
+  {"name": "Inflation Euroraum", "wert": "3,7 %", "stand": "November, vorläufig", "quelle_name": "markteinblicke.de", "quelle_url": "https://markteinblicke.de/135186/2026/12/ezb-zinserhoehung-dezember-2026-bauzinsen-ausblick-2027/"},
+  {"name": "Bauzins 10 J.", "wert": "3,99 %", "stand": "Stand 10.12. · 15 Jahre: 4,11 %", "quelle_name": "markteinblicke.de", "quelle_url": "https://markteinblicke.de/135186/2026/12/ezb-zinserhoehung-dezember-2026-bauzinsen-ausblick-2027/"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Inflation Deutschland und Bund 10 J. ohne neuen belegten Wert.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "dax-minus", "titel": "DAX verliert 1,4 % auf 25.605 Punkte", "text": ["Der DAX schloss gestern bei 25.605 Punkten und gab damit 370 Punkte nach. Als Gründe nennt der Bericht die Zinssorgen nach der Fed-Entscheidung, schwächere US-Börsen und Belastungen im KI-Sektor.", "Die US-Notenbank hatte neben der Zinserhöhung zwei weitere Schritte für 2027 signalisiert. Stark nachgegeben haben unter anderem SAP und Siemens Energy, Rheinmetall legte zu."], "beratung": "Bei verunsicherten Depotkunden: Rücksetzer nach Zinsentscheiden gehören dazu, der Sparplan kauft bei niedrigeren Kursen mehr Anteile.", "quellen": [{"name": "ad-hoc-news.de", "datum": "10.12.2026", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-43-prozent-tiefer-wegen-zins-und-ki-sorgen/70663701"}]},
+   {"id": "rentenreform-2027", "titel": "Rentenreform: kein Kabinettsbeschluss vor Weihnachten", "text": ["Laut dpa-Informationen gibt es vor Weihnachten keinen Kabinettsbeschluss zur Rentenreform. Die Regierung plant das Gesamtpaket samt Kapitalrente für 2027; deren Start zum 1.1.2028 soll gesichert bleiben.", "Der Referentenentwurf des Arbeitsministeriums vom 27.11. sieht unter anderem vor: Ab 2032 steigt das früheste Rentenalter für langjährig Versicherte von 63 auf 64, und die Regelaltersgrenze wird an die Lebenserwartung gekoppelt. Inhalte können sich noch ändern."], "beratung": "Kunden ab Jahrgang 1965 und jünger: Jetzt eine Rentenlücken-Rechnung mit späterem Rentenbeginn anbieten, die Eckpunkte sind noch nicht endgültig.", "quellen": [{"name": "Haufe (dpa)", "datum": "08.12.2026", "url": "https://www.haufe.de/sozialwesen/versicherungen-beitraege/rentenreform-die-wichtigsten-aenderungen-im-ueberblick_240_704512.html"}]},
+   {"id": "munich-re-cyber", "titel": "Cyberangriff auf Munich Re und Ergo", "text": ["Nach Angriffen auf mehrere Konzerngesellschaften hat die Munich Re Gruppe weltweit alle aus dem Internet erreichbaren Systeme vom Netz genommen, betroffen waren auch Ergo und MEAG. Seit dem 7.12. werden die Dienste nach Wichtigkeit schrittweise wieder gestartet.", "Einige Dienste fehlen noch, bis zum Normalbetrieb kann es dauern. Ob Kundendaten betroffen sind, nennt die Mitteilung nicht."], "beratung": "Ergo-Kunden können verunsichert sein: Erreichbarkeit und Schadenmeldung prüfen und über Datenschutz informieren, ohne Spekulation über Datenabflüsse.", "quellen": [{"name": "Munich Re", "datum": "07.12.2026", "url": "https://www.munichre.com/de/unternehmen/media-relations/statements/2026/statement-2026-12-07.html"}]}
+  ]},
+  {"titel": "Geldanlage & Märkte", "meldungen": [
+   {"id": "ezb-17-dezember", "titel": "EZB: Zinserhöhung am 17.12. erwartet", "text": ["Volkswirte rechnen damit, dass die EZB den Einlagensatz von 2,50 auf 2,75 % anhebt. Bundesbankpräsident Nagel sagte, eine Erhöhung dürfte niemanden überraschen.", "Die Inflation im Euroraum lag im November vorläufig bei 3,7 %, getrieben von Energiepreisen (+18,1 % zum Vorjahr)."], "beratung": "Tages- und Festgeld werden attraktiver, aber bei 3,7 % Inflation bleibt die Realverzinsung dünn: ein guter Anlass, Liquidität und langfristige Anlage zu trennen.", "quellen": [{"name": "markteinblicke.de", "datum": "10.12.2026", "url": "https://markteinblicke.de/135186/2026/12/ezb-zinserhoehung-dezember-2026-bauzinsen-ausblick-2027/"}]}
+  ]},
+  {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+   {"id": "bauzinsen-seitwaerts", "titel": "Bauzinsen laufen seitwärts bei rund 4 %", "text": ["Für 10 Jahre Zinsbindung nennt der Bericht rund 3,99 %, für 15 Jahre rund 4,11 %. Die Bestzinsen bewegen sich seit Mitte November seitwärts.", "Kurzfristig erwartet der Autor seitwärts bis leicht steigende Zinsen und rät, nicht auf sinkende Zinsen zu warten."], "beratung": "Bei Anschlussfinanzierungen 2027 ein Forward-Darlehen durchrechnen. Die Werte sind Bestzinsen, keine Angebote.", "quellen": [{"name": "markteinblicke.de", "datum": "10.12.2026", "url": "https://markteinblicke.de/135186/2026/12/ezb-zinserhoehung-dezember-2026-bauzinsen-ausblick-2027/"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Die Rentenreform kommt erst 2027, aber der Trend ist klar: später in Rente. Lassen Sie uns Ihre Lücke mit einem späteren Rentenbeginn durchrechnen.“"],
+ "fusszeile": "Zusammengestellt am 11.12.2026. Heute wenige tagesaktuelle, belegbare Fachpresse-Meldungen; ältere Beiträge (u. a. Altersvorsorgedepot, Frühstart-Rente) wurden nicht aufgenommen. Keine neuen tecis-Meldungen."
+}
