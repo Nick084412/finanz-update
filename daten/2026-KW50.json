@@ -1,0 +1,306 @@
+{
+ "typ": "woche",
+ "datum": "2026-12-13",
+ "kw": "KW 50",
+ "top": [
+  {
+   "titel": "DAX verliert 2,3 % auf 25.316 Punkte",
+   "kurz": "KI-Finanzierungssorgen und die Fed-Zinserhöhung drückten die Börsen; am Freitag fiel der DAX zeitweise unter 25.000.",
+   "anker": "dax-woche"
+  },
+  {
+   "titel": "Fed erhöht den Leitzins auf 4,00–4,25 %",
+   "kurz": "Für 2027 stellt die US-Notenbank zwei weitere Erhöhungen in Aussicht.",
+   "anker": "fed"
+  },
+  {
+   "titel": "Bundestag beschließt die Pflegereform",
+   "kurz": "Das Gesetz passierte am 11.12. mit 305 zu 269 Stimmen; höherer Zuschlag für Kinderlose, Entlastungen bleiben teils erhalten.",
+   "anker": "pflegereform"
+  },
+  {
+   "titel": "Rentenreform: kein Kabinettsbeschluss vor Weihnachten",
+   "kurz": "Das Gesamtpaket soll erst 2027 beschlossen werden; das Altersvorsorgedepot startet aber am 1. Januar.",
+   "anker": "rentenreform"
+  },
+  {
+   "titel": "EZB entscheidet am Donnerstag über die Zinsen",
+   "kurz": "Ökonomen erwarten eine Anhebung des Einlagensatzes von 2,50 % auf 2,75 %.",
+   "anker": "termin-ezb"
+  }
+ ],
+ "kennzahlen": [
+  {
+   "name": "DAX",
+   "wert": "25.316",
+   "vorher": "25.917",
+   "stand": "Schluss Fr 11.12. · −1,1 % am Tag, −2,3 % auf die Woche",
+   "quelle_name": "aktiencheck.de (dpa-AFX)",
+   "quelle_url": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
+  },
+  {
+   "name": "EZB-Einlagensatz",
+   "wert": "2,50 %",
+   "vorher": "2,50 %",
+   "stand": "unverändert · Entscheidung am 17.12., Anhebung auf 2,75 % erwartet",
+   "quelle_name": "aktiencheck.de",
+   "quelle_url": "https://aktiencheck.de/artikel/dezember-termine-fed-am-9-haushaltsfrist-am-11-ezb-am-17-dezember-welche"
+  },
+  {
+   "name": "Bauzins 10 J.",
+   "wert": "4,22 %",
+   "vorher": "ca. 4,3 %",
+   "stand": "Stand 07.12. (Interhyp)",
+   "quelle_name": "Interhyp",
+   "quelle_url": "https://www.interhyp.de/zinsen/"
+  },
+  {
+   "name": "Inflation DE",
+   "wert": "2,6 %",
+   "vorher": "2,8 %",
+   "stand": "November, vorläufig (Destatis)",
+   "quelle_name": "Destatis",
+   "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+  },
+  {
+   "name": "Inflation Euroraum",
+   "wert": "3,7 %",
+   "vorher": "4,0 %",
+   "stand": "November, vorläufig · Kernrate 2,4 %",
+   "quelle_name": "aktiencheck.de",
+   "quelle_url": "https://aktiencheck.de/artikel/dezember-termine-fed-am-9-haushaltsfrist-am-11-ezb-am-17-dezember-welche"
+  }
+ ],
+ "kennzahlen_hinweis": "MSCI World und die Bund-Rendite (10 J.) konnten für Freitag nicht belegt werden und fehlen. Der Bauzins ist der Stand vom 07.12., nicht vom Freitag.",
+ "rubriken": [
+  {
+   "titel": "Altersvorsorge & Rente",
+   "meldungen": [
+    {
+     "id": "rentenreform",
+     "titel": "Rentenreform: Gesamtpaket erst 2027",
+     "text": [
+      "Die Regierung will die Rentenreform nicht mehr vor Weihnachten im Kabinett beschließen, sondern erst 2027. Der Entwurf sieht laut Haufe eine spätere Frührente und eine Kopplung an die Lebenserwartung vor."
+     ],
+     "beratung": "Kunden bei Rentenfragen auf den noch offenen Stand hinweisen und keine Details als sicher darstellen.",
+     "quellen": [
+      {
+       "name": "Haufe",
+       "datum": "11.12.2026",
+       "url": "https://www.haufe.de/sozialwesen/versicherungen-beitraege/rentenreform-die-wichtigsten-aenderungen-im-ueberblick_240_704512.html"
+      }
+     ]
+    },
+    {
+     "id": "avd-start",
+     "titel": "Altersvorsorgedepot startet am 1. Januar 2027",
+     "text": [
+      "Die neuen Produkte sollen ab 1.1.2027 angeboten werden; die Kosten beim Standarddepot sind auf 1,0 % gedeckelt. Der Staat zahlt 50 Cent je Euro Eigenbeitrag bis 360 € im Jahr und 25 Cent je Euro bis 1.800 €, die Grundzulage steigt auf 540 €.",
+      "Bestehende Riester-Verträge laufen weiter, neue im alten Modell sind ab 2027 nicht mehr möglich. Der Wechsel ist freiwillig."
+     ],
+     "beratung": "Jetzt ist der Moment, Riester-Kunden ihre Optionen (Behalten, Wechseln, Fristen) zu erklären.",
+     "quellen": [
+      {
+       "name": "Bundesregierung",
+       "datum": "Dezember 2026",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"
+      }
+     ]
+    },
+    {
+     "id": "riester-frist",
+     "titel": "Riester nach altem Recht: Frist endet am 31. Dezember",
+     "text": [
+      "Wer noch einen Riester-Vertrag nach den alten Regeln braucht, muss bis zum Jahresende handeln."
+     ],
+     "beratung": "Kunden mit Bedarf noch vor Weihnachten ansprechen.",
+     "quellen": [
+      {
+       "name": "Pfefferminzia",
+       "datum": "20.11.2026",
+       "url": "https://www.pfefferminzia.de/vorsorge/wer-jetzt-noch-einen-riester-vertrag-nach-altem-recht-braucht/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Versicherungen",
+   "meldungen": [
+    {
+     "id": "pflegereform",
+     "titel": "Bundestag beschließt die Pflegereform",
+     "text": [
+      "Das Pflegeneuordnungsgesetz wurde am 11.12. mit 305 Ja- zu 269 Nein-Stimmen bei einer Enthaltung angenommen. Die Beitragsbemessungsgrenze steigt um 300 € im Monat, der Zuschlag für Kinderlose auf 0,9 %. Ab 2028 gibt es einen Zuschlag von 0,52 % für bisher beitragsfrei mitversicherte Ehepartner.",
+      "Die Verhinderungspflege bleibt erhalten, der Entlastungsbetrag von 131 € bleibt bei Pflegegrad 1 bis Ende Juni 2028. Ein Termin für die Bundesrats-Befassung nennt der Bundestag nicht."
+     ],
+     "beratung": "Gutes Argument für das Gespräch über private Pflegevorsorge und die Kosten im Pflegefall.",
+     "quellen": [
+      {
+       "name": "Bundestag",
+       "datum": "11.12.2026",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
+      }
+     ]
+    },
+    {
+     "id": "munich-re-cyber",
+     "titel": "Cyberangriff auf Munich Re und Ergo",
+     "text": [
+      "Munich Re nahm nach Angriffen alle aus dem Internet erreichbaren Systeme vom Netz, betroffen waren auch Ergo und MEAG. Seit dem 7.12. werden die Dienste schrittweise wieder gestartet. Ob Kundendaten betroffen sind, nennt die Mitteilung nicht."
+     ],
+     "beratung": "Kunden können bei Ergo-Verträgen Fragen haben; ein Anlass, auch über Cyber-Versicherung zu sprechen.",
+     "quellen": [
+      {
+       "name": "Munich Re",
+       "datum": "07.12.2026",
+       "url": "https://www.munichre.com/de/unternehmen/media-relations/statements/2026/statement-2026-12-07.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Geldanlage & Märkte",
+   "meldungen": [
+    {
+     "id": "dax-woche",
+     "titel": "DAX: Wochenminus von 2,3 %",
+     "text": [
+      "Der DAX schloss am Freitag bei 25.315,60 Punkten (−1,1 %), zeitweise lag er bei 24.890,77 und damit unter 25.000. Auslöser waren Zweifel an der Finanzierung des KI-Booms (u. a. Nvidia, Nscale) und die Zinssorgen. Der Dow Jones verlor 3,5 %, der S&P 500 3,2 %, der Euro Stoxx 50 2,0 % auf die Woche.",
+      "Das Jahreshoch liegt bei 27.001,67 Punkten (12.11.)."
+     ],
+     "beratung": "Schwankungen gehören dazu: Sparplan-Kunden beruhigen, breite Streuung betonen.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de (dpa-AFX)",
+       "datum": "11.12.2026",
+       "url": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
+      }
+     ]
+    },
+    {
+     "id": "fed",
+     "titel": "Fed erhöht den Leitzins auf 4,00–4,25 %",
+     "text": [
+      "Die US-Notenbank hob am 9.12. um 0,25 Punkte an; ihre Prognosen deuten auf zwei weitere Erhöhungen 2027. Die US-Inflation lag im November bei 3,7 %."
+     ],
+     "beratung": "Steigende Zinsen: Festgeld und Anleihen werden interessanter, Aktienkurse reagieren oft nervös.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "11.12.2026",
+       "url": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Baufinanzierung & Immobilien",
+   "meldungen": [
+    {
+     "id": "bauzinsen",
+     "titel": "Bauzinsen: 10 Jahre bei rund 4,2 %",
+     "text": [
+      "Interhyp nennt für 10 Jahre Zinsbindung 4,22 % (Stand 07.12.). Der Baufi24-Schnitt lag im November bei 4,46 %. Wegen des Zinsdrucks sieht Interhyp kurzfristig wenig Spielraum für Rückgänge; die EZB-Entscheidung steht aus."
+     ],
+     "beratung": "Kunden mit Anschlussfinanzierung oder Kaufplänen: Zinssicherung jetzt prüfen.",
+     "quellen": [
+      {
+       "name": "Interhyp",
+       "datum": "07.12.2026",
+       "url": "https://www.interhyp.de/zinsen/"
+      },
+      {
+       "name": "Baufi24",
+       "datum": "Dezember 2026",
+       "url": "https://www.baufi24.de/presse/pressemitteilungen/zinskommentar-122026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Recht, Regulierung & Politik",
+   "meldungen": [
+    {
+     "id": "us-haushalt",
+     "titel": "US-Senat verhindert vorerst einen Shutdown",
+     "text": [
+      "In der Nacht zum Samstag billigte der US-Senat eine Übergangsfinanzierung bis zum 19. März 2027."
+     ],
+     "beratung": "Ein Risiko für die Märkte ist damit zunächst vom Tisch.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "12.12.2026",
+       "url": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Ausblick auf die neue Woche",
+   "meldungen": [
+    {
+     "id": "termin-ezb",
+     "titel": "Do 17.12.: EZB-Zinsentscheidung",
+     "text": [
+      "Die Bekanntgabe ist für 14:15 Uhr angesetzt. Erwartet wird eine Anhebung des Einlagensatzes um 0,25 Punkte auf 2,75 %."
+     ],
+     "beratung": "Bauzinsen und Tagesgeld können sich bewegen; Kunden vorab informieren.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "Dezember 2026",
+       "url": "https://aktiencheck.de/artikel/dezember-termine-fed-am-9-haushaltsfrist-am-11-ezb-am-17-dezember-welche"
+      },
+      {
+       "name": "LBBW",
+       "datum": "Dezember 2026",
+       "url": "https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html"
+      }
+     ]
+    },
+    {
+     "id": "termin-ifo",
+     "titel": "Do 17.12.: ifo-Geschäftsklima und EU-Gipfel (17./18.12.)",
+     "text": [
+      "Am selben Tag erscheint das ifo-Geschäftsklima für Dezember; der EU-Gipfel ist für den 17. und 18.12. angesetzt."
+     ],
+     "beratung": "Konjunkturdaten als Gesprächsstoff bei Anlagekunden.",
+     "quellen": [
+      {
+       "name": "LBBW",
+       "datum": "Dezember 2026",
+       "url": "https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html"
+      }
+     ]
+    },
+    {
+     "id": "termin-bundestag",
+     "titel": "Fr 18.12.: Letzte Bundestagssitzung 2026",
+     "text": [
+      "Auf der Agenda steht laut Quelle das Energiepaket (EEG-Reform und Netzpaket)."
+     ],
+     "beratung": "Letzte Gesetzesbeschlüsse des Jahres im Blick behalten.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "Dezember 2026",
+       "url": "https://aktiencheck.de/artikel/dezember-termine-fed-am-9-haushaltsfrist-am-11-ezb-am-17-dezember-welche"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aufhaenger": [
+  "Riester-Kunden: Die Frist nach altem Recht endet am 31.12. – behalten oder zum Altersvorsorgedepot wechseln?",
+  "Kursrückgang bei DAX & Co.: Warum Sparpläne auch in unruhigen Wochen weiterlaufen sollten.",
+  "Die EZB-Entscheidung am Donnerstag: Was steigende Zinsen für Baufinanzierung und Tagesgeld bedeuten."
+ ],
+ "fusszeile": "Zusammengestellt am 13.12.2026."
+}
