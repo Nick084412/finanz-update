@@ -1,0 +1,32 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-14",
+ "top": [
+  {"titel": "EZB-Entscheidung am Donnerstag: Anhebung auf 2,75 % erwartet", "kurz": "Alle 71 befragten Ökonomen rechnen mit einer Erhöhung, 46 sehen darin den Höhepunkt.", "anker": "ezb-umfrage"},
+  {"titel": "Bauzinsen sinken auf rund 3,9 %", "kurz": "Zehn Jahre Zinsbindung sind laut aktiencheck etwa 0,2 Punkte günstiger als im November.", "anker": "bauzinsen-kw50"},
+  {"titel": "Dax-Erholung droht zu versanden", "kurz": "Zinsängste und KI-Zweifel dämpfen die Stimmung; der Dax steht bei rund 25.270 Punkten.", "anker": "dax-ausblick"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.316", "stand": "Schluss Fr 11.12. · −1,1 % (Vorbörse Mo ca. −0,1 %)", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-prognose-morgen"},
+  {"name": "EZB-Einlagensatz", "wert": "2,50 %", "stand": "unverändert · Entscheidung am 17.12., Anhebung auf 2,75 % erwartet", "quelle_name": "cash-online.de (Reuters)", "quelle_url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/"},
+  {"name": "Bauzins 10 J.", "wert": "3,94 %", "stand": "Sollzins, Stand 13.12. · rund 0,2 Punkte unter November", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"},
+  {"name": "Inflation DE", "wert": "2,6 %", "stand": "November, vorläufig", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"},
+  {"name": "Bund 10 J.", "wert": "3,12 %", "stand": "Stand 11.12. · Vorwoche 3,24 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"}
+ ],
+ "kennzahlen_hinweis": "Der MSCI World konnte nicht belegt werden und fehlt. Der Dax-Schlusskurs vom Montag lag zum Zeitpunkt der Erstellung noch nicht vor.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "ezb-umfrage", "titel": "EZB: Dritte Zinserhöhung wird erwartet", "text": ["Laut einer Reuters-Umfrage unter 71 Ökonomen rechnen alle mit einer Anhebung des Einlagensatzes um 0,25 Punkte auf 2,75 % am Donnerstag. 46 davon halten es für die letzte Erhöhung, 25 erwarten eine weitere im ersten Quartal 2027.", "Die Inflation im Euroraum lag im November vorläufig bei 3,7 %, nach 4,0 % im Oktober."], "beratung": "Vor dem Termin Kunden mit Baukredit-Plänen oder Tagesgeld ansprechen: Was ändert sich, was ist schon eingepreist?", "quellen": [{"name": "cash-online.de (Reuters)", "datum": "11.12.2026", "url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/"}]},
+   {"id": "bauzinsen-kw50", "titel": "Bauzinsen geben nach", "text": ["Für zehn Jahre Zinsbindung liegt der Sollzins laut aktiencheck bei rund 3,93 bis 3,94 %, die besten Angebote effektiv bei etwa 4,00 %. Das sind rund 0,2 Punkte weniger als im November. Die Rendite der zehnjährigen Bundesanleihe fiel auf etwa 3,12 %.", "Die EZB-Erhöhung gilt als eingepreist; entscheidend ist, was sie für 2027 signalisiert. Beispiel: 300.000 € bei 2 % Tilgung und 3,94 % kosten rund 1.485 € Rate im Monat."], "beratung": "Kunden mit Anschlussfinanzierung oder Kaufplänen: Zinssicherung jetzt konkret durchrechnen.", "quellen": [{"name": "aktiencheck.de", "datum": "13.12.2026", "url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"}]},
+   {"id": "dax-ausblick", "titel": "Dax: Jahresend-Rally fraglich", "text": ["Laut dpa-AFX-Wochenausblick dämpfen Zinsängste nach der Fed-Erhöhung und Zweifel an der KI-Finanzierung die Stimmung. Der Dax stand zuletzt bei 25.269 Punkten; sein Kursgewinn 2026 ist auf wenige Prozentpunkte geschrumpft, das Rekordhoch lag Mitte November knapp über 27.000.", "Termine der Woche: ZEW (Di), Einkaufsmanagerindizes (Mi), EZB und ifo-Geschäftsklima (Do), GfK-Konsumklima (Fr)."], "beratung": "Sparplan-Kunden beruhigen: Schwankungen gehören dazu, regelmäßiges Sparen läuft weiter.", "quellen": [{"name": "ARIVA.DE (dpa-AFX)", "datum": "14.12.2026", "url": "https://www.ariva.de/news/wochenausblick-dax-erholung-droht-nach-kursrutsch-endgueltig-12239882"}]}
+  ]},
+  {"titel": "Altersvorsorge & Rente", "meldungen": [
+   {"id": "avdz-beraterdatenbank", "titel": "Beraterdatenbank zum Altersvorsorgedepot startet Registrierung", "text": ["Das Altersvorsorgedepot-Zentrum hat die Registrierung für eine bundesweite Beraterdatenbank geöffnet. Vermittler, Makler und Finanzberater können sich kostenlos eintragen; der Basiseintrag soll dauerhaft kostenfrei bleiben.", "Es handelt sich um eine Mitteilung des Betreibers selbst, nicht um eine unabhängige Prüfung."], "beratung": "Einmal prüfen, ob ein Eintrag sinnvoll ist, denn Kunden suchen vor dem Start im Januar gezielt nach Ansprechpartnern.", "quellen": [{"name": "presse-archiv.org (Pressemitteilung AVDZ)", "datum": "12.12.2026", "url": "https://www.presse-archiv.org/wirtschaft/altersvorsorgedepot-zentrum-startet-registrierungsphase-fuer-bundesweite-avd-beraterdatenbank/"}]}
+  ]},
+  {"titel": "Recht, Regulierung & Politik", "meldungen": [
+   {"id": "lagarde-wechsel", "titel": "EZB: Lagarde geht früher, Nachfolger steht bereit", "text": ["Christine Lagarde soll die EZB am 7. Februar 2027 verlassen. Als Nachfolger ist Pablo Hernández de Cos vorgeschlagen, der Wirtschaftsausschuss des EU-Parlaments stimmte mit 41 zu 1 zu. Die Abstimmung im Plenum steht im Dezember an, die formale Ernennung liegt beim EU-Gipfel."], "beratung": "Für Zinsgespräche: Der Präsidentenwechsel kommt kurz nach der nächsten EZB-Sitzung am 4. Februar.", "quellen": [{"name": "cash-online.de (Reuters)", "datum": "11.12.2026", "url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Die Bauzinsen sind seit November etwas gefallen – wenn bei Ihnen eine Anschlussfinanzierung ansteht, rechnen wir jetzt mal durch, was eine frühe Zinssicherung bringt.“", "„Der Dax ist von seinem Hoch etwas zurückgekommen. Genau dafür ist ein Sparplan gedacht: Sie kaufen regelmäßig, egal wie die Woche lief.“"],
+ "fusszeile": "Zusammengestellt am 14.12.2026. Heute wenige neue, belegte Meldungen; keine neuen tecis-/Swiss-Life-Meldungen gefunden. Der Dax-Schluss vom Montag fehlt noch."
+}
