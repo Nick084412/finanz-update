@@ -1,0 +1,29 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-15",
+ "top": [
+  {"titel": "Pflegereform beschlossen: Kinderlose zahlen ab Januar mehr", "kurz": "Der Zuschlag für Kinderlose steigt auf 0,9 Punkte; am 18.12. entscheidet der Bundesrat.", "anker": "pflegereform"},
+  {"titel": "Elf Krankenkassen wollen Zusatzbeitrag 2027 senken", "kurz": "Der Durchschnittswert bleibt bei 2,9 %, einzelne Kassen sparen bis zu 0,8 Punkte.", "anker": "kassen-zusatzbeitrag"},
+  {"titel": "Dax schließt vor EZB-Termin leicht im Plus", "kurz": "25.358 Punkte, aber ohne Schwung: Zinsentscheid am Donnerstag und Iran-Krieg bremsen.", "anker": "dax-montag"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.358", "stand": "Schluss Mo 14.12. · +0,17 %", "quelle_name": "ARIVA.DE (dpa-AFX)", "quelle_url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240873"},
+  {"name": "EZB-Einlagensatz", "wert": "2,50 %", "stand": "unverändert · Entscheidung am 17.12., Anhebung auf 2,75 % erwartet", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-ökonomen-erwarten-am-17-dezember-die-anhebung-auf-275-prozent"},
+  {"name": "Bauzins 10 J.", "wert": "3,94 %", "stand": "Sollzins, Stand 13.12.", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"},
+  {"name": "Inflation DE", "wert": "2,6 %", "stand": "November, vorläufig", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"},
+  {"name": "Bund 10 J.", "wert": "3,12 %", "stand": "Stand 11.12.", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"}
+ ],
+ "kennzahlen_hinweis": "Der MSCI World konnte nicht belegt werden und fehlt. Bauzins, Inflation und Bund-Rendite sind unverändert vom Vortag.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "pflegereform", "titel": "Pflegereform beschlossen", "text": ["Der Bundestag hat die Pflegereform verabschiedet. Sie soll 2027 rund 6,25 Mrd. € bringen, bei einem erwarteten Defizit von 7,6 Mrd. €. Der Beitragssatz mit einem Kind bleibt bei 3,6 %, der Zuschlag für Kinderlose steigt von 0,6 auf 0,9 Punkte (insgesamt 4,5 %).", "Die Beitragsbemessungsgrenze steigt 2027 um 300 € im Monat. Ab 2028 wird die beitragsfreie Familienmitversicherung eingeschränkt. Wer Ende 2026 schon in Pflegegrad 1 ist, behält den Entlastungsbetrag bis 30.06.2028. Der Bundesrat entscheidet abschließend am 18.12."], "beratung": "Kinderlose und Gutverdiener ansprechen: Die Mehrkosten sind gering, aber die Pflegelücke bleibt ein guter Anlass für Pflegezusatz-Check.", "quellen": [{"name": "dpa-AFX via Investing.com", "datum": "11.12.2026", "url": "https://de.investing.com/news/general-news/roundup-bundestag-beschliest-pflegereform-3808590"}]},
+   {"id": "kassen-zusatzbeitrag", "titel": "Zusatzbeitrag 2027: Elf Kassen wollen senken", "text": ["Der rechnerische Durchschnitt liegt 2027 unverändert bei 2,9 %. Laut Übersicht wollen unter anderem Knappschaft (4,30 auf 3,50 %), BKK24 und Bahn-BKK (jeweils minus 0,55 Punkte) senken. TK, Barmer und DAK wollen ihre Sätze möglichst halten.", "Einige Beschlüsse der Verwaltungsräte und Genehmigungen stehen noch aus."], "beratung": "Gesetzlich Versicherte auf das Sonderkündigungsrecht bei Erhöhung hinweisen und Kassenvergleich anbieten.", "quellen": [{"name": "monrose.de", "datum": "14.12.2026", "url": "https://monrose.de/2026/12/14/krankenkassen-2027-diese-gesetzlichen-krankenversicherungen-werden-guenstiger/"}]},
+   {"id": "dax-montag", "titel": "Dax: kleines Plus ohne Schwung", "text": ["Der Dax schloss am Montag 0,17 % höher bei 25.358 Punkten und hielt sich damit über 25.000. Der MDax gab 0,34 % auf 30.226 Punkte nach.", "Gebremst wurde der Markt von der Sorge vor einer neuen Eskalation im Iran-Krieg. Am Donnerstag entscheiden EZB und Bank of England, am Freitag folgen die Bank of Japan und der große Verfallstag an den Terminbörsen."], "beratung": "Sparplan-Kunden: Schwankungen rund um Zinstermine sind normal, wer regelmäßig einzahlt, muss nichts tun.", "quellen": [{"name": "ARIVA.DE (dpa-AFX)", "datum": "14.12.2026", "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240873"}]}
+  ]},
+  {"titel": "Geldanlage & Märkte", "meldungen": [
+   {"id": "ezb-donnerstag", "titel": "EZB am Donnerstag: Ausblick zählt mehr als die Erhöhung", "text": ["Alle befragten Ökonomen erwarten am 17.12. um 14:15 Uhr die Anhebung des Einlagensatzes von 2,50 auf 2,75 %. Die Pressekonferenz folgt um 14:45 Uhr.", "Viele Beobachter sehen die Erhöhung bereits im Markt eingepreist; wichtiger sei die Aussage zum Zinsweg 2027."], "beratung": "Vorab bei Kunden mit Tagesgeld oder Anschlussfinanzierung nachfassen und nach dem Termin kurz einordnen.", "quellen": [{"name": "aktiencheck.de", "datum": "14.12.2026", "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-donnerstag-dritte-erhoehung-auf-275-prozent-erwartet-ist-es"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Ab Januar steigt der Pflegebeitrag für Kinderlose – lassen Sie uns bei der Gelegenheit prüfen, wie Ihre Absicherung im Pflegefall aussieht.“"],
+ "fusszeile": "Zusammengestellt am 15.12.2026. Heute weniger Meldungen als üblich: Es gab keine belegbaren neuen tecis-/Swiss-Life-Meldungen und kaum frische Fachpresse-Artikel mit Datum."
+}
