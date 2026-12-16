@@ -1,0 +1,30 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-16",
+ "top": [
+  {"titel": "DAX fällt auf 25.142 Punkte", "kurz": "Ein schwacher ZEW-Index und Zinssorgen vor der EZB-Sitzung drückten die Stimmung.", "anker": "dax-zew"},
+  {"titel": "EZB entscheidet am Donnerstag", "kurz": "Alle befragten Ökonomen erwarten eine Anhebung des Einlagensatzes auf 2,75 %.", "anker": "ezb"},
+  {"titel": "Riester kündigen? Im Dezember besser nicht", "kurz": "Ein Übertrag ins Altersvorsorgedepot ist erst ab 1. Januar 2027 möglich.", "anker": "riester-uebertrag"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "25.142", "stand": "Schluss Di 15.12. · −0,85 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"},
+  {"name": "EZB-Einlagensatz", "wert": "2,50 %", "stand": "unverändert · Entscheidung am 17.12., Anhebung auf 2,75 % erwartet", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-zinserhoehung-auf-275-prozent-im-blick"},
+  {"name": "Inflation Euroraum", "wert": "3,7 %", "stand": "November, vorläufig (Oktober: 4,0 %)", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-zinserhoehung-auf-275-prozent-im-blick"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Bund-Rendite, Bauzins und Inflation Deutschland konnten heute nicht neu belegt werden und fehlen. Letzter belegter Bauzins: 4,22 % (Interhyp, Stand 07.12.).",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "dax-zew", "titel": "DAX schließt 0,85 % tiefer", "text": ["Der DAX beendete den Dienstag bei 25.142 Punkten, nur neun der 40 Werte legten zu. Der ZEW-Konjunkturindex fiel im Dezember auf 24,0 Punkte; erwartet worden waren rund 31.", "In den USA verloren Dow Jones (−1,62 %) und S&P 500 (−1,30 %), unter anderem wegen Aussagen eines Fed-Vertreters zu möglichen weiteren Zinserhöhungen 2027."], "beratung": "Kunden mit Sparplan beruhigen: Schwankungen vor dem Jahresende sind normal, regelmäßiges Sparen läuft einfach weiter.", "quellen": [{"name": "aktiencheck.de", "datum": "15.12.2026", "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"}]},
+   {"id": "ezb", "titel": "EZB-Entscheid am Donnerstag: 2,75 % erwartet", "text": ["Am 17.12. um 14:15 Uhr gibt die EZB ihre Zinsentscheidung bekannt. Laut Reuters-Umfrage erwarten alle 71 befragten Ökonomen eine Anhebung des Einlagensatzes um 0,25 Punkte auf 2,75 %.", "46 der 71 sehen darin den Höhepunkt, 25 rechnen mit einem weiteren Schritt, am ehesten im ersten Quartal 2027. Die Inflation im Euroraum lag im November bei 3,7 %."], "beratung": "Kunden mit Baufinanzierung oder Tagesgeld vorab auf mögliche Zinsbewegungen hinweisen.", "quellen": [{"name": "aktiencheck.de", "datum": "15.12.2026", "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-zinserhoehung-auf-275-prozent-im-blick"}, {"name": "cash-online.de", "datum": "Dezember 2026", "url": "https://www.cash-online.de/a/ezb-zinsentscheid-oekonomen-erwarten-dritte-zinserhoehung-2026-733470/"}]},
+   {"id": "riester-uebertrag", "titel": "Riester im Dezember kündigen? Besser nicht", "text": ["Laut finanzen.net ist ein Übertrag von Riester-Guthaben ins Altersvorsorgedepot erst ab dem 1. Januar 2027 möglich. Wer vorher kündigt, muss Zulagen und Steuervorteile zurückzahlen.", "Ein Übertrag ist endgültig, ein Weg zurück ins alte System ist danach ausgeschlossen."], "beratung": "Riester-Kunden jetzt sagen: nichts überstürzen, erst Optionen prüfen und im neuen Jahr in Ruhe entscheiden.", "quellen": [{"name": "finanzen.net", "datum": "13.12.2026", "url": "https://www.finanzen.net/ratgeber/news/riester-ins-altersvorsorgedepot-was-du-jetzt-klaeren-kannst-13-12-2026-01/"}]}
+  ]},
+  {"titel": "Altersvorsorge & Rente", "meldungen": [
+   {"id": "riester-bestand", "titel": "Riester-Bestand: 14,66 Millionen Verträge", "text": ["Ende 2025 gab es laut Arbeitsministerium rund 14,66 Millionen Riester-Verträge, davon 9,745 Mio. Versicherungen und 2,996 Mio. Fondsverträge. Der Bestand sinkt seit 2020 jedes Jahr, ein gutes Fünftel bis knapp ein Viertel der Verträge ruht.", "Zum 1.1.2027 löst das Altersvorsorgedepot die Riester-Förderung ab; bestehende Verträge bleiben unverändert, ein Wechsel ist freiwillig."], "beratung": "Ruhende Riester-Verträge im eigenen Kundenbestand sichten und gezielt ansprechen.", "quellen": [{"name": "cash-online.de", "datum": "16.11.2026", "url": "https://www.cash-online.de/a/altersvorsorgedepot-2027-riester-bestand-sinkt-auf-1466-millionen-730595/"}]}
+  ]},
+  {"titel": "Versicherungen", "meldungen": [
+   {"id": "zurich-bu", "titel": "Zurich: günstigere BU und mehr Leistungen ab 2027", "text": ["Zurich stuft zum 1.1.2027 rund 2.300 Berufe um ein bis drei Berufsklassen besser ein; handwerklich Tätige und Akademiker zahlen weniger. Bei schweren Schädel-Hirn-Traumata gibt es künftig schon ab Diagnose eine frühe Leistung.", "Für versicherte Kinder zahlt Zurich zudem eine Soforthilfe vom Zwölffachen der Monatsrente, wenn eine Berufsunfähigkeit vor dem 21. Lebensjahr eintritt."], "beratung": "Anlass, bestehende BU-Angebote und Berufsgruppen von Kunden zu überprüfen.", "quellen": [{"name": "Zurich Newsroom", "datum": "15.12.2026", "url": "https://www.newsroom.zurich.de/pressreleases/berufsunfaehigkeit-zurich-bietet-mehr-schutz-und-senkt-beitraege-3487430"}]}
+  ]}
+ ],
+ "aufhaenger": ["Riester-Kunden: „Bitte nicht im Dezember kündigen – ein Übertrag geht erst ab Januar, und vorher drohen Rückzahlungen.“", "Anlagekunden: „Der DAX schwankt vor dem Jahresende, Ihr Sparplan läuft trotzdem entspannt weiter.“"],
+ "fusszeile": "Zusammengestellt am 16.12.2026. Heute wenige neue belegte Meldungen; keine neuen tecis-Meldungen gefunden."
+}
