@@ -1,0 +1,37 @@
+{
+  "typ": "tag",
+  "datum": "2026-12-18",
+  "top": [
+    {"titel": "EZB erhöht den Einlagensatz auf 2,75 %", "kurz": "Dritte Zinserhöhung 2026; die neuen Sätze gelten ab 23. Dezember.", "anker": "ezb-erhoeht"},
+    {"titel": "DAX erholt sich über 25.000 Punkte", "kurz": "Plus von 1,42 % auf 25.175 Punkte nach der EZB-Entscheidung.", "anker": "dax-erholt"},
+    {"titel": "Altersvorsorgedepot startet am 1. Januar", "kurz": "Es löst Riester für Neuverträge ab, ohne Beitragsgarantie.", "anker": "avd-start"}
+  ],
+  "kennzahlen": [
+    {"name": "DAX", "wert": "25.175", "stand": "Schluss Do 17.12. · +1,42 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026"},
+    {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "erhöht am 17.12. von 2,50 %, gilt ab 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+    {"name": "Bauzins 10 J.", "wert": "ca. 4,0–4,25 %", "stand": "Stand 12.–17.12., je nach Anbieter und Beleihung", "quelle_name": "Dr. Klein", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"},
+    {"name": "Inflation Euroraum", "wert": "3,7 %", "stand": "November (Oktober: 4,0 %)", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"}
+  ],
+  "kennzahlen_hinweis": "MSCI World, Inflation Deutschland und die aktuelle Bund-Rendite konnten heute nicht belegt werden und fehlen.",
+  "rubriken": [
+    {"titel": "Das Wichtigste heute", "meldungen": [
+      {"id": "ezb-erhoeht", "titel": "EZB hebt den Einlagensatz auf 2,75 % an", "text": ["Wie erwartet hat die EZB am Donnerstag alle drei Leitzinsen um 0,25 Punkte erhöht. Der Einlagensatz liegt nun bei 2,75 %, der Hauptrefinanzierungssatz bei 2,90 %. Die neuen Sätze gelten ab dem 23. Dezember.", "Die EZB rechnet für 2027 mit einer Inflation von durchschnittlich 3,1 % (bisher 2,5 %) und nennt die Lage „höchst unsicher“. Ob es der letzte Schritt war, ist offen: Nur 34 von 73 befragten Ökonomen sehen darin den Höhepunkt. Banken entscheiden selbst, wie viel sie an Sparer weitergeben."], "beratung": "Kunden mit Tagesgeld oder auslaufender Zinsbindung fragen jetzt nach: Zinsen vergleichen, aber auch die Inflation von 3,7 % im Blick behalten.", "quellen": [{"name": "cash-online.de", "datum": "17.12.2026", "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"}, {"name": "aktiencheck.de", "datum": "17.12.2026", "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-dezember-2026-ergebnis"}]},
+      {"id": "dax-erholt", "titel": "DAX holt den Verlust vom Vortag fast komplett auf", "text": ["Der DAX schloss am Donnerstag bei 25.175,51 Punkten, ein Plus von 1,42 %. Damit liegt er wieder über seiner 200-Tage-Linie. Getragen wurde der Anstieg von Chip- und Energietechnikwerten, Infineon und Siemens Energy legten jeweils rund 6 % zu.", "Der Markt nahm die Zinserhöhung gelassen auf, auch weil sie so erwartet worden war."], "beratung": "Gutes Beispiel für Sparplan-Kunden: Zwei Tage, minus 1,3 % und plus 1,4 %. Wer ruhig weiter spart, muss nicht raten.", "quellen": [{"name": "aktiencheck.de", "datum": "17.12.2026", "url": "https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026"}, {"name": "ad-hoc-news.de", "datum": "17.12.2026", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-42-prozent-hoeher-nach-ezb-zinserhoehung/70683493"}]},
+      {"id": "avd-start", "titel": "Altersvorsorgedepot startet zum 1. Januar 2027", "text": ["Ab dem 1. Januar löst das Altersvorsorgedepot die Riester-Rente bei Neuverträgen ab. Es erlaubt Aktienfonds und ETFs, eine Beitragsgarantie ist nicht mehr nötig. Die effektiven Kosten des Standarddepots sind auf 1 % gedeckelt. Bestehende Riester-Verträge laufen weiter.", "Die Frühstart-Rente soll Kindern von 6 bis 18 Jahren monatlich 10 Euro vom Staat bringen. Laut aktiencheck.de haben Bundestag und Bundesrat zugestimmt; eine zweite Quelle dazu fand ich nicht."], "beratung": "Riester-Kunden jetzt nicht zu vorschnellem Kündigen raten, sondern nach Neujahr Angebote und Kosten in Ruhe vergleichen.", "quellen": [{"name": "aktiencheck.de", "datum": "Dezember 2026", "url": "https://aktiencheck.de/artikel/aenderungen-2027-anleger-sparer-altersvorsorgedepot-fruehstart-rente"}]}
+    ]},
+    {"titel": "Geldanlage & Märkte", "meldungen": [
+      {"id": "freibetrag-2027", "titel": "Freistellungsaufträge zum Jahreswechsel prüfen", "text": ["Der Sparerpauschbetrag bleibt 2027 bei 1.000 Euro (Paare 2.000 Euro). Der Grundfreibetrag soll auf 12.564 Euro steigen.", "Bei rund 4 % Zins ist der Freibetrag schon bei etwa 25.000 Euro Guthaben ausgeschöpft. Ein falsch verteilter Freistellungsauftrag führt zu unnötigem Steuerabzug."], "beratung": "Zum Jahresende kurz fragen: Passen die Freistellungsaufträge noch, auch bei Kindern und Ehepartnern?", "quellen": [{"name": "aktiencheck.de", "datum": "Dezember 2026", "url": "https://aktiencheck.de/artikel/aenderungen-2027-anleger-sparer-altersvorsorgedepot-fruehstart-rente"}, {"name": "Raisin", "datum": "Dezember 2026", "url": "https://www.raisin.com/de-de/tagesgeld/tagesgeldkonto-steuern/"}]}
+    ]},
+    {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+      {"id": "bauzins-18", "titel": "Bauzinsen: etwa 4 % für zehn Jahre Zinsbindung", "text": ["Die besten Angebote für zehn Jahre liegen Mitte Dezember laut Vermittlern bei knapp 4 %, Interhyp nannte am 7. Dezember 4,22 %, nach einem Höchststand von 4,42 % im Oktober. Die Spanne hängt stark von Beleihung und Bonität ab.", "Der Interhyp-Bankenpanel erwartet kurzfristig 4 bis 4,5 %. Laufende Darlehen sind von der EZB-Entscheidung nicht sofort betroffen."], "beratung": "Kunden mit Anschlussfinanzierung 2027 früh ansprechen: Ein Forward-Darlehen sichert den heutigen Zins.", "quellen": [{"name": "aktiencheck.de", "datum": "KW 50 2026", "url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"}, {"name": "Dr. Klein", "datum": "17.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}]}
+    ]},
+    {"titel": "Recht, Regulierung & Politik", "meldungen": [
+      {"id": "lagarde-nachfolge", "titel": "EZB-Wechsel: Hernández de Cos folgt auf Lagarde", "text": ["Christine Lagarde hat ihren vorzeitigen Rückzug angekündigt. Die Sitzung am 4. Februar 2027 ist ihre letzte, sie scheidet am 7. Februar aus. Nachfolger wird der Spanier Pablo Hernández de Cos, er übernimmt am 8. Februar."], "beratung": "Für Zinsfragen von Kunden: Die nächste EZB-Entscheidung im Februar kommt mit neuer Führung, Planungssicherheit gibt es also nur bedingt.", "quellen": [{"name": "cash-online.de", "datum": "17.12.2026", "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"}]}
+    ]}
+  ],
+  "aufhaenger": [
+    "Sparer: „Die EZB hat die Zinsen erhöht, aber die Inflation liegt bei 3,7 %. Lassen Sie uns schauen, ob Ihr Geld auf dem Tagesgeld wirklich arbeitet.“",
+    "Riester-Kunden: „Ab Januar gibt es das Altersvorsorgedepot. Ihren Vertrag müssen Sie nicht überstürzt ändern, wir vergleichen in Ruhe.“"
+  ],
+  "fusszeile": "Zusammengestellt am 18.12.2026. Heute weniger Meldungen als üblich: In der Fachpresse fand ich keine belegbar neuen Artikel vom 17./18.12. Keine neuen tecis-Meldungen gefunden."
+}
