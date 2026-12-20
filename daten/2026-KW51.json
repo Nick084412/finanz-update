@@ -1,0 +1,303 @@
+{
+ "typ": "woche",
+ "datum": "2026-12-20",
+ "kw": "KW 51",
+ "top": [
+  {
+   "titel": "EZB erhöht den Einlagensatz auf 2,75 %",
+   "kurz": "Dritte Zinserhöhung 2026; die neuen Sätze gelten ab 23. Dezember.",
+   "anker": "ezb-erhoeht"
+  },
+  {
+   "titel": "DAX schließt die Woche bei 25.465 Punkten",
+   "kurz": "Nach dem Rutsch unter 25.000 holte der Index bis Freitag auf und legte auf die Woche 0,6 % zu.",
+   "anker": "dax-woche"
+  },
+  {
+   "titel": "Bundesrat lässt die Pflegereform passieren",
+   "kurz": "Kinderlose zahlen ab Januar 0,9 Punkte Zuschlag; die meisten Regeln gelten ab 1.1.2027.",
+   "anker": "pflegereform-final"
+  },
+  {
+   "titel": "Altersvorsorgedepot startet am 1. Januar",
+   "kurz": "Neue Riester-Verträge sind nur noch bis 31.12.2026 möglich.",
+   "anker": "avd-start"
+  },
+  {
+   "titel": "Kurze Weihnachtswoche an der Börse",
+   "kurz": "Nur drei Handelstage bis Mittwoch, 23.12.; dann ruht der Xetra-Handel bis 28.12.",
+   "anker": "ausblick-handel"
+  }
+ ],
+ "kennzahlen": [
+  {
+   "name": "DAX",
+   "wert": "25.465",
+   "vorher": "25.316",
+   "stand": "Schluss Fr 18.12. · +1,15 % am Tag, +0,6 % auf die Woche",
+   "quelle_name": "ariva.de (dpa-AFX)",
+   "quelle_url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+  },
+  {
+   "name": "EZB-Einlagensatz",
+   "wert": "2,75 %",
+   "vorher": "2,50 %",
+   "stand": "erhöht am 17.12., gilt ab 23.12.",
+   "quelle_name": "cash-online.de",
+   "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+  },
+  {
+   "name": "Bauzins 10 J.",
+   "wert": "3,92 %",
+   "vorher": "3,94 %",
+   "stand": "Sollzins, Top-Angebot Dr. Klein, Stand 20.12. (Vorwert: aktiencheck, 13.12.; nur bedingt vergleichbar)",
+   "quelle_name": "drklein.de",
+   "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"
+  },
+  {
+   "name": "Inflation DE",
+   "wert": "2,6 %",
+   "vorher": "2,6 %",
+   "stand": "November, vorläufig; keine neuere Zahl seit der Vorwoche",
+   "quelle_name": "aktiencheck.de",
+   "quelle_url": "https://aktiencheck.de/artikel/bauzinsen-aktuell-kw-50-2026"
+  }
+ ],
+ "kennzahlen_hinweis": "MSCI World und Bund 10 J. konnten für Freitag nicht belegt werden und fehlen deshalb.",
+ "rubriken": [
+  {
+   "titel": "Altersvorsorge & Rente",
+   "meldungen": [
+    {
+     "id": "avd-start",
+     "titel": "Altersvorsorgedepot startet zum 1. Januar 2027",
+     "text": [
+      "Ab Januar löst das Altersvorsorgedepot die Riester-Rente bei Neuverträgen ab. Neue Riester-Verträge sind nur noch bis zum 31. Dezember 2026 möglich, bestehende laufen weiter und werden weiter gefördert.",
+      "Im Standarddepot gilt eine Kostenobergrenze, eine Beitragsgarantie ist dort nicht mehr vorgeschrieben. Laut einer Verivox-Umfrage wollen bislang nur 43 % der unter 60-Jährigen das neue Modell abschließen, viele sind noch unentschlossen."
+     ],
+     "beratung": "Kunden mit Riester-Vertrag jetzt nicht überstürzt kündigen, sondern Übertrag und Alternativen ab Januar sauber prüfen.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "18.12.2026",
+       "url": "https://aktiencheck.de/artikel/aenderungen-2027-anleger-sparer-altersvorsorgedepot-fruehstart-rente"
+      },
+      {
+       "name": "it-boltwise.de",
+       "datum": "20.12.2026",
+       "url": "https://www.it-boltwise.de/neuer-altersvorsorgedepot-start-2027-riester-endet-freibetraege-steigen.html"
+      }
+     ]
+    },
+    {
+     "id": "avd-beratungsbedarf",
+     "titel": "Große Produktvielfalt erhöht den Beratungsbedarf",
+     "text": [
+      "Eine BCA-Auswertung bei Versicherern wie Allianz Leben, Stuttgarter und WWK kommt zu dem Schluss, dass die Vielfalt der neuen geförderten Produkte den Beratungsbedarf erhöht."
+     ],
+     "beratung": "Der Vergleich der Anbieter und Kosten wird zum Beratungsthema – gute Gelegenheit für Gespräche zum Jahresstart.",
+     "quellen": [
+      {
+       "name": "BCA AG",
+       "datum": "02.12.2026",
+       "url": "https://www.bca.de/neue-gefoerderte-altersvorsorge-grosse-produktvielfalt-erhoeht-den-beratungsbedarf/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Versicherungen",
+   "meldungen": [
+    {
+     "id": "bu-zurich",
+     "titel": "Zurich: günstigere BU-Tarife ab 2027",
+     "text": [
+      "Zurich stuft zum 1.1.2027 rund 2.300 Berufe um ein bis drei Berufsklassen besser ein; handwerklich Tätige und Akademiker zahlen weniger."
+     ],
+     "beratung": "Bei Bestandskunden prüfen, ob sich ein Vergleich oder Wechsel zum Jahreswechsel lohnt.",
+     "quellen": [
+      {
+       "name": "Zurich Newsroom",
+       "datum": "16.12.2026",
+       "url": "https://www.newsroom.zurich.de/pressreleases/berufsunfaehigkeit-zurich-bietet-mehr-schutz-und-senkt-beitraege-3487430"
+      }
+     ]
+    },
+    {
+     "id": "bu-netto",
+     "titel": "BU-Rente: Jeder fünfte Euro geht an die Krankenversicherung",
+     "text": [
+      "Freiwillig gesetzlich Versicherte zahlen laut Berechnung rund 20 % ihrer BU-Rente für Kranken- und Pflegeversicherung. Bei 4.500 € Rente sind das etwa 900 € im Monat."
+     ],
+     "beratung": "Die BU-Rente lieber etwas höher ansetzen, damit netto genug übrig bleibt.",
+     "quellen": [
+      {
+       "name": "cash-online.de",
+       "datum": "17.12.2026",
+       "url": "https://www.cash-online.de/a/bu-rente-2027-jeder-fuenfte-euro-geht-an-die-krankenversicherung-733300/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Geldanlage & Märkte",
+   "meldungen": [
+    {
+     "id": "ezb-erhoeht",
+     "titel": "EZB erhöht den Einlagensatz auf 2,75 %",
+     "text": [
+      "Wie erwartet hob die EZB am Donnerstag alle drei Leitzinsen um 0,25 Punkte an. Der Einlagensatz liegt nun bei 2,75 %, der Hauptrefinanzierungssatz bei 2,90 %. Die neuen Sätze gelten ab dem 23. Dezember.",
+      "Die Inflation im Euroraum lag im November bei 3,7 %."
+     ],
+     "beratung": "Tagesgeld und Festgeld bleiben attraktiv, für langfristige Ziele zählt weiter der Anlagehorizont, nicht die Zinsrunde.",
+     "quellen": [
+      {
+       "name": "cash-online.de",
+       "datum": "17.12.2026",
+       "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+      }
+     ]
+    },
+    {
+     "id": "dax-woche",
+     "titel": "DAX holt auf und schließt bei 25.465 Punkten",
+     "text": [
+      "Der DAX stieg am Freitag um 1,15 % auf 25.464,88 Punkte und legte auf die Woche um 0,6 % zu. Gestützt wurde er vom großen Verfallstag, starken US-Börsen und gefragten Technologiewerten. Das Rekordhoch vom 12. November liegt bei 27.001,67 Punkten."
+     ],
+     "beratung": "Schwankungen von 1 % am Tag sind normal – bei nervösen Kunden an den langen Anlagehorizont erinnern.",
+     "quellen": [
+      {
+       "name": "ariva.de (dpa-AFX)",
+       "datum": "18.12.2026",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+      }
+     ]
+    },
+    {
+     "id": "freistellung",
+     "titel": "Freistellungsaufträge zum Jahreswechsel prüfen",
+     "text": [
+      "Der Sparerpauschbetrag bleibt 2027 bei 1.000 Euro (Paare 2.000 Euro). Der Grundfreibetrag soll auf 12.564 Euro steigen."
+     ],
+     "beratung": "Vor Jahresende kurz prüfen, ob die Freistellungsaufträge der Kunden sinnvoll verteilt sind.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "18.12.2026",
+       "url": "https://aktiencheck.de/artikel/aenderungen-2027-anleger-sparer-altersvorsorgedepot-fruehstart-rente"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Baufinanzierung & Immobilien",
+   "meldungen": [
+    {
+     "id": "bauzins",
+     "titel": "Bauzinsen bei knapp 4 %",
+     "text": [
+      "Der beste Sollzins für zehn Jahre Zinsbindung liegt laut Dr. Klein bei 3,92 % (effektiv 3,99 %), gerechnet für ein Darlehen von 350.000 €. Finanztip nannte zuletzt je nach Beleihung 4,1 bis 4,2 %. Die Spanne hängt stark von Beleihung und Anbieter ab."
+     ],
+     "beratung": "Zinsen vergleichen lassen – schon kleine Unterschiede bei der Beleihung machen spürbar etwas aus.",
+     "quellen": [
+      {
+       "name": "drklein.de",
+       "datum": "20.12.2026",
+       "url": "https://www.drklein.de/aktuelle-bauzinsen.html"
+      },
+      {
+       "name": "finanztip.de",
+       "datum": "15.12.2026",
+       "url": "https://www.finanztip.de/baufinanzierung/hypothekenzinsen/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Recht, Regulierung & Politik",
+   "meldungen": [
+    {
+     "id": "pflegereform-final",
+     "titel": "Bundesrat lässt die Pflegereform passieren",
+     "text": [
+      "Der Bundesrat rief am 18. Dezember den Vermittlungsausschuss nicht an. Die Beitragsbemessungsgrenze steigt um 300 Euro im Monat, der Zuschlag für Kinderlose steigt um 0,3 auf 0,9 Punkte. Die meisten Regeln gelten ab 1.1.2027; das Gesetz braucht noch die Unterschrift des Bundespräsidenten.",
+      "Der Entlastungsbetrag beträgt ab 2027 393 Euro pro Quartal für Pflegegrad 2 bis 5. Die Länder mahnten per Entschließung mehr Unterstützung an, am Gesetz ändert das nichts."
+     ],
+     "beratung": "Für Kinderlose steigen die Pflegekosten – Anlass, private Pflegevorsorge anzusprechen.",
+     "quellen": [
+      {
+       "name": "netz-trends.de",
+       "datum": "18.12.2026",
+       "url": "https://www.netz-trends.de/pflegereform-bundesrat-passiert-dezember-2026/"
+      },
+      {
+       "name": "bundesrat.de",
+       "datum": "18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Ausblick auf die neue Woche",
+   "meldungen": [
+    {
+     "id": "ausblick-handel",
+     "titel": "Mo 21.–Mi 23.12.: Nur drei Handelstage",
+     "text": [
+      "Xetra ist am 24. und 25. Dezember geschlossen; der nächste reguläre Handelstag ist laut Wochenausblick Montag, der 28.12. Wichtigster Termin ist Mittwoch, 23.12., um 14:30 Uhr mit US-Inflationsdaten (PCE) und US-Wachstum."
+     ],
+     "beratung": "Kunden darauf hinweisen, dass Orders vor Weihnachten spätestens am 23.12. ausgeführt werden.",
+     "quellen": [
+      {
+       "name": "investing.com",
+       "datum": "18.12.2026",
+       "url": "https://de.investing.com/news/stock-market-news/borseausblick-bis-23-dezember-nur-3-handelstage--mittwoch-entscheidet-3817278"
+      }
+     ]
+    },
+    {
+     "id": "ausblick-mo",
+     "titel": "Mo 21.12.: Bundesbank-Monatsbericht und Verbrauchervertrauen",
+     "text": [
+      "Am Montag erscheinen um 12:00 Uhr der Bundesbank-Monatsbericht und um 16:00 Uhr das Verbrauchervertrauen im Euroraum (vorläufig)."
+     ],
+     "beratung": "Gute Stimmungszeichen für das Gespräch über Konsum und Sparquote.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de",
+       "datum": "17.12.2026",
+       "url": "https://aktiencheck.de/artikel/boersen-ausblick-bis-weihnachten-bank-of-japan-bundesbank-bundesrat-welche"
+      }
+     ]
+    },
+    {
+     "id": "ausblick-23",
+     "titel": "Mi 23.12.: Neue EZB-Zinssätze gelten",
+     "text": [
+      "Die erhöhten EZB-Leitzinsen treten am 23. Dezember in Kraft; der Einlagensatz beträgt dann 2,75 %."
+     ],
+     "beratung": "Kunden mit variablen Krediten oder Tagesgeld auf mögliche Anpassungen hinweisen.",
+     "quellen": [
+      {
+       "name": "cash-online.de",
+       "datum": "17.12.2026",
+       "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aufhaenger": [
+  "Riester-Vertrag im Bestand? Bis 31.12. ist noch Zeit, die Optionen mit dem neuen Altersvorsorgedepot ab Januar zu besprechen.",
+  "Die EZB hat den Zins auf 2,75 % angehoben – was bedeutet das für Tagesgeld, Festgeld und die Baufinanzierung?",
+  "Pflegekosten steigen für Kinderlose: Wie ist die private Pflegevorsorge aufgestellt?"
+ ],
+ "fusszeile": "Zusammengestellt am 20.12.2026."
+}
