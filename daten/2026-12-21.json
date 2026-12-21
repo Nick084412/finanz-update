@@ -1,0 +1,27 @@
+{
+  "typ": "tag",
+  "datum": "2026-12-21",
+  "top": [
+    {"titel": "Rente nach 45 Beitragsjahren bleibt offen", "kurz": "Kabinettsbeschluss zur Einschränkung ist auf 2027 verschoben, beschlossen ist noch nichts.", "anker": "rente45-offen"},
+    {"titel": "DAX schließt die Woche über 25.400 Punkten", "kurz": "Plus von 1,15 % am Freitag, Weihnachtswoche mit verkürztem Handel.", "anker": "dax-woche"},
+    {"titel": "Bundeszuschuss zur Rente wird stärker gekürzt", "kurz": "Der Bundesrat billigte das Haushaltsbegleitgesetz mit drei statt einer Milliarde Euro Kürzung.", "anker": "bundeszuschuss"}
+  ],
+  "kennzahlen": [
+    {"name": "DAX", "wert": "25.465", "stand": "Schluss Fr 18.12. · +1,15 %", "quelle_name": "ARIVA.DE", "quelle_url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-12246788"},
+    {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "erhöht am 17.12., gilt ab 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+    {"name": "Bauzins 10 J.", "wert": "ca. 4,0 %", "stand": "beste Konditionen, Stand 19./20.12.", "quelle_name": "Dr. Klein", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
+  ],
+  "kennzahlen_hinweis": "MSCI World, Inflation Deutschland und Bund-Rendite konnten heute nicht belegt werden und fehlen. Die Börsen waren am Wochenende geschlossen.",
+  "rubriken": [
+    {"titel": "Das Wichtigste heute", "meldungen": [
+      {"id": "rente45-offen", "titel": "Rente nach 45 Beitragsjahren: Zukunft weiter offen", "text": ["Der Bundesrat hat das Haushaltsbegleitgesetz für 2027 gebilligt. Die Zukunft der abschlagsfreien Rente nach 45 Beitragsjahren bleibt dabei offen: Der Kabinettsbeschluss zur Einschränkung ist auf 2027 verschoben.", "Diskutiert wird, den frühestmöglichen Renteneintritt an die Regelaltersgrenze zu koppeln und ab dem Jahrgang 1964 weniger Zeiten anzurechnen. Abgeschafft ist die Regel nicht, offiziell entschieden ist nichts."], "beratung": "Kunden um die 60 verunsichert das Thema: Es gilt weiter heutiges Recht, aber ein persönlicher Rentencheck lohnt sich jetzt.", "quellen": [{"name": "cash-online.de", "datum": "21.12.2026", "url": "https://cash-online.de/a/rente-nach-45-beitragsjahren-zukunft-bleibt-nach-bundesratsbeschluss-offen-733946"}]},
+      {"id": "dax-woche", "titel": "DAX schließt Woche bei 25.465 Punkten", "text": ["Der DAX legte am Freitag nach dem großen Verfallstag um 1,15 % auf 25.464,88 Punkte zu, Infineon führte mit plus 4,3 %. MTU verlor rund 8,8 %. Auf Wochensicht steht ein Plus von etwa 0,6 %, seit Jahresbeginn rund 4 %.", "In der verkürzten Weihnachtswoche ist offen, ob noch eine Jahresendrallye kommt. Das Rekordhoch vom 12.11. (27.001,67) liegt etwa 6 % entfernt. Am 24., 25. und 31.12. ist kein Handel."], "beratung": "Für Sparplan-Kunden: Schwankungen wie in diesen Wochen gehören dazu, Jahresplus von rund 4 % zeigt, dass Geduld zählt.", "quellen": [{"name": "ARIVA.DE", "datum": "18.12.2026", "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-12246788"}, {"name": "aktiencheck.de", "datum": "20.12.2026", "url": "https://aktiencheck.de/artikel/jahresendrallye-2026-weihnachtsrally-kommt-sie-noch-20-12-2026"}]},
+      {"id": "bundeszuschuss", "titel": "Bundeszuschuss zur Rentenversicherung sinkt stärker", "text": ["Laut cash-online.de kürzt das vom Bundesrat gebilligte Begleitgesetz den Bundeszuschuss zur Rentenversicherung um drei Milliarden Euro statt wie geplant um eine Milliarde."], "beratung": "Gutes Argument im Gespräch: Die gesetzliche Rente steht unter Finanzierungsdruck, private Vorsorge bleibt wichtig.", "quellen": [{"name": "cash-online.de", "datum": "21.12.2026", "url": "https://cash-online.de/a/rente-nach-45-beitragsjahren-zukunft-bleibt-nach-bundesratsbeschluss-offen-733946"}]}
+    ]},
+    {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+      {"id": "bauzins-21", "titel": "Bauzinsen: Spitzenkonditionen bei etwa 4 %", "text": ["Laut Dr. Klein liegen die besten Zinsen für zehn Jahre bei rund 3,99 %, je nach Zinsbindung zwischen 3,99 und 4,68 %. Seit Juli sind sie um etwa 0,8 Prozentpunkte gestiegen.", "Für das erste Halbjahr 2027 erwartet Dr. Klein 3,8 bis 4,5 % für zehn Jahre."], "beratung": "Kunden mit Anschlussfinanzierung 2027: Jetzt Angebote einholen, Forward-Darlehen prüfen.", "quellen": [{"name": "Dr. Klein", "datum": "20.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}]}
+    ]}
+  ],
+  "aufhaenger": ["„Ob die Rente nach 45 Jahren bleibt, ist noch offen. Lassen Sie uns Ihren Rentenverlauf ansehen, damit Sie ruhig planen können.“"],
+  "fusszeile": "Zusammengestellt am 21.12.2026. Ruhiger Wochenstart mit Weihnachtspause: Es gab nur wenige neue Meldungen, daher weniger als sonst. Keine neuen tecis-Meldungen gefunden."
+}
