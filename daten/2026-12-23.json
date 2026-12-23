@@ -1,0 +1,24 @@
+{
+  "typ": "tag",
+  "datum": "2026-12-23",
+  "top": [
+    {"titel": "Altersvorsorgedepot ersetzt ab Januar die Riester-Rente", "kurz": "Rund 50 Millionen Menschen können das neue Depot eröffnen; Verbraucherschützer und Branche bewerten es überwiegend positiv.", "anker": "avd-start"},
+    {"titel": "Broker kämpfen um Kunden für das Altersvorsorgedepot", "kurz": "Anbieter werben um die staatlich geförderte Rente, Kosten und Anlageart sollten Kunden genau vergleichen.", "anker": "avd-broker"},
+    {"titel": "DAX schließt vierten Tag in Folge im Plus", "kurz": "Schluss bei 25.940 Punkten (+0,59 %), das Jahresplus liegt bei knapp 6 %.", "anker": "dax-dienstag"}
+  ],
+  "kennzahlen": [
+    {"name": "DAX", "wert": "25.940", "stand": "Schluss Di 22.12. · +0,59 %", "quelle_name": "finanzen.at", "quelle_url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-1036850790"},
+    {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "erhöht am 17.12., gilt ab 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+    {"name": "Bauzins 10 J.", "wert": "ca. 4,0 %", "stand": "beste Konditionen, Stand 22.12.", "quelle_name": "Dr. Klein", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
+  ],
+  "kennzahlen_hinweis": "MSCI World, Inflation Deutschland und Bund-Rendite konnten heute nicht belegt werden und fehlen.",
+  "rubriken": [
+    {"titel": "Das Wichtigste heute", "meldungen": [
+      {"id": "avd-start", "titel": "Altersvorsorgedepot löst Riester ab", "text": ["Ab Januar 2027 ersetzt das Altersvorsorgedepot die staatlich geförderte Riester-Rente. Eröffnen können es laut Handelsblatt rund 50 Millionen Angestellte, Beamte, Freiberufler und Selbstständige.", "Verbraucherschützer, Finanzbranche und Politiker bewerten das Depot überwiegend positiv, auch wenn es nicht in allen Punkten überzeugt. Offen ist unter anderem, wie die Riester-Verträge künftig behandelt werden und wo die besten Angebote zu finden sind."], "beratung": "Gesprächsaufhänger für Riester-Kunden: Erst prüfen, ob ein Wechsel wirklich Vorteile bringt, bevor Verträge angefasst werden.", "quellen": [{"name": "Handelsblatt", "datum": "22.12.2026", "url": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-wie-funktioniert-das-neue-altersvorsorgedepot-ab-januar-2027/100265976.html"}]},
+      {"id": "avd-broker", "titel": "Anbieter werben um das Altersvorsorgedepot", "text": ["Banken und Broker bringen sich für den Start in Stellung und werben um Kunden für die geförderte Rente. Das Depot ist laut Bericht stark auf kostengünstige Fonds ausgerichtet.", "Weil das Anlagerisiko beim Sparer liegt, empfiehlt der Beitrag, Konto- und Verwaltungskosten sowie die Anlageart der Anbieter genau zu vergleichen. Einzelne Details sind noch offen."], "beratung": "Kunden schon jetzt auf die Kostenfrage vorbereiten: Welche Gebühren fallen an, und wie wird das Geld angelegt?", "quellen": [{"name": "aktien.news", "datum": "22.12.2026", "url": "https://www.aktien.news/altersvorsorgedepot-2027-broker-kampfen-um-die-staatlich-geforderte-rente"}]},
+      {"id": "dax-dienstag", "titel": "DAX: Weihnachtsrally geht weiter", "text": ["Der DAX stieg am Dienstag um 0,59 % auf 25.939,93 Punkte und legte damit den vierten Handelstag in Folge zu. Den höchsten Stand seit Mitte November verfehlte er nur knapp. Seit Jahresbeginn liegt das Plus bei knapp sechs Prozent.", "Ein Analyst verweist auf die Saisonstatistik, die für die letzten Handelstage des Jahres gute Chancen auf weitere Gewinne sieht."], "beratung": "Für Sparplan-Kunden: Ein gutes Jahresende ist kein Grund für Aktionismus, regelmäßiges Weitersparen bleibt der Kern.", "quellen": [{"name": "finanzen.at", "datum": "22.12.2026", "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-1036850790"}]}
+    ]}
+  ],
+  "aufhaenger": ["Ab Januar gibt es das Altersvorsorgedepot. Lassen Sie uns gemeinsam prüfen, was das für Ihren bestehenden Vertrag bedeutet, bevor Sie etwas unterschreiben."],
+  "fusszeile": "Zusammengestellt am 23.12.2026. Heute wenig neue Meldungen in der Fachpresse, keine neuen tecis-Meldungen gefunden. Einige Fachportale waren nicht abrufbar."
+}
