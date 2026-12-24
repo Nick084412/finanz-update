@@ -1,0 +1,31 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-24",
+ "top": [
+  {"titel": "DAX schließt vor Weihnachten bei 26.306 Punkten", "kurz": "Fünfter Gewinntag in Folge, rund 6 % Plus seit dem 16. Dezember.", "anker": "dax-weihnachtsrally"},
+  {"titel": "Rente 2027: Beitragsbemessungsgrenze steigt auf 8.850 Euro", "kurz": "Zum Jahreswechsel ändert sich einiges in der gesetzlichen Rente.", "anker": "rente-2027"},
+  {"titel": "Bauzinsen bleiben knapp über 4 %", "kurz": "Zehn Jahre Zinsbindung kosten laut Interhyp aktuell 4,09 %.", "anker": "bauzins-weihnachten"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "26.306", "stand": "Schluss Mi 23.12. · +1,41 %", "quelle_name": "ariva.de (dpa-AFX)", "quelle_url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"},
+  {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "erhöht am 17.12., gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/"},
+  {"name": "Bauzins 10 J.", "wert": "4,09 %", "stand": "Stand 23.12. (Interhyp-Durchschnitt)", "quelle_name": "Interhyp", "quelle_url": "https://www.interhyp.de/zinsen/"},
+  {"name": "Inflation DE", "wert": "2,6 %", "stand": "November, bestätigt (Vormonat 2,8 %)", "quelle_name": "Statistisches Bundesamt", "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"}
+ ],
+ "kennzahlen_hinweis": "MSCI World und Rendite der 10-jährigen Bundesanleihe konnten heute nicht belegt werden und fehlen.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "dax-weihnachtsrally", "titel": "DAX: Weihnachtsrally bringt Index nahe ans Rekordhoch", "text": ["Der DAX hat am 23. Dezember 1,41 % zugelegt und mit 26.306 Punkten geschlossen. Es war der fünfte Gewinntag in Folge; seit dem Tief vom 16. Dezember steht ein Plus von rund 6 %. Bis zum Rekord von Mitte November fehlen noch knapp 700 Punkte.", "Heute, am 24. Dezember, und morgen wird nicht gehandelt. Der nächste Handelstag ist Montag, der 28. Dezember."], "beratung": "Gute Gelegenheit, Kunden zu erinnern: Wer nach dem Rutsch Mitte Dezember ruhig geblieben ist (oder weiter per Sparplan investiert hat), wurde belohnt.", "quellen": [{"name": "ariva.de (dpa-AFX)", "datum": "23.12.2026", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"}]},
+   {"id": "rente-2027", "titel": "Rente 2027: Das ändert sich zum Jahreswechsel", "text": ["Die Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung steigt auf 8.850 Euro im Monat (bisher 8.450 Euro). Neurentner müssen 2027 laut Berichten 84,5 % ihrer Rente versteuern. Die Rentenbeiträge selbst bleiben unverändert.", "Einige Punkte stammen noch aus Gesetzentwürfen und werden in den Quellen unterschiedlich dargestellt. Verbindlich sind die endgültigen Gesetze."], "beratung": "Gut als Aufhänger für den Jahresstart-Check: Wie hoch ist die Rentenlücke, wenn die Besteuerung weiter steigt?", "quellen": [{"name": "Stuttgarter Nachrichten", "datum": "Dezember 2026", "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/altersvorsorge-was-sich-bei-der-rente-2027-alles-aendert-79864809.html"}, {"name": "t-online", "datum": "Dezember 2026", "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101582942/rente-diese-wichtigen-aenderungen-kommen-2027-auf-rentner-zu.html"}]},
+   {"id": "bauzins-weihnachten", "titel": "Bauzinsen: um die 4 Prozent", "text": ["Für zehn Jahre Zinsbindung nennt Interhyp zum 23. Dezember durchschnittlich 4,09 %. Andere Anbieter melden je nach Beleihung und Bonität zwischen rund 3,7 % und 4,3 %; die Zinsen sind seit Oktober gesunken (Allianz/FMH: von 4,52 % auf 4,26 % am 17.12.).", "Interhyp erwartet für die nächste Zeit Werte zwischen 4 und 4,5 %."], "beratung": "Kunden mit anstehender Anschlussfinanzierung: jetzt Angebote einholen und Forward-Darlehen prüfen.", "quellen": [{"name": "Interhyp", "datum": "23.12.2026", "url": "https://www.interhyp.de/zinsen/"}, {"name": "Allianz", "datum": "17.12.2026", "url": "https://www.allianz.de/recht-und-eigentum/baufinanzierung/zinsen/"}]}
+  ]},
+  {"titel": "Versicherungen", "meldungen": [
+   {"id": "munich-re-cyber", "titel": "Nach Cyberangriff: Ergo und DKV noch eingeschränkt", "text": ["Nach dem Vorfall bei Munich Re (Anfang Dezember) waren die Online-Dienste von Ergo und DKV laut procontra eine Woche nach Wiederanlauf der IT-Systeme weiter eingeschränkt."], "beratung": "Kunden dieser Versicherer können nachfragen: Hilfreich ist, Ansprechpartner und Erreichbarkeit im Schadenfall zu klären.", "quellen": [{"name": "procontra", "datum": "Dezember 2026", "url": "https://www.procontra-online.de/ressort/versicherungen"}]}
+  ]},
+  {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+   {"id": "hypoport-verkauf", "titel": "Hypoport verkauft Tochter Hypoport B.V.", "text": ["Der Finanzvertriebs- und Plattformanbieter Hypoport hat seine Tochter Hypoport B.V. an die Andromeda Group Europe verkauft. Er erwartet daraus rund 7 Millionen Euro zusätzlichen operativen Gewinn für 2026. Die Aktie stieg um 3,3 %."], "beratung": "Für Berater vor allem als Branchen-Info zur Baufi-Plattformwelt relevant.", "quellen": [{"name": "ariva.de (dpa-AFX)", "datum": "23.12.2026", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"}]}
+  ]}
+ ],
+ "aufhaenger": ["„Zum Jahresende lohnt ein kurzer Blick: Ist Ihr Depot noch so aufgestellt wie geplant, und wie sieht Ihre Rente nach den Änderungen 2027 aus?“"],
+ "fusszeile": "Zusammengestellt am 24.12.2026. Wegen der Feiertage wenig neue Fachpresse-Meldungen; keine neuen tecis-Meldungen gefunden. Einige Fachportale waren nicht abrufbar."
+}
