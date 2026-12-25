@@ -1,0 +1,27 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-25",
+ "top": [
+  {"titel": "Altersvorsorgedepot startet in einer Woche", "kurz": "Ab 1. Januar 2027 löst es Riester bei Neuverträgen ab; Zulage bis 540 € im Jahr.", "anker": "avd-regeln"},
+  {"titel": "DAX schließt vor Weihnachten bei 26.306 Punkten", "kurz": "Fünfter Gewinntag in Folge, das Rekordhoch liegt noch rund 2,6 % entfernt.", "anker": "dax-weihnachten"},
+  {"titel": "Bauzinsen knapp unter 4 %", "kurz": "Bester Zehn-Jahres-Sollzins laut Dr. Klein aktuell bei 3,98 %.", "anker": "bauzins-weihnacht"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "26.306", "vorher": "25.465", "stand": "Schluss Mi 23.12. · +1,41 % am Tag (Vorwert: Schluss 18.12.)", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-23"},
+  {"name": "EZB-Einlagensatz", "wert": "2,75 %", "vorher": "2,50 %", "stand": "erhöht am 17.12., gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+  {"name": "Bauzins 10 J.", "wert": "3,98 %", "vorher": "3,92 %", "stand": "Sollzins, Top-Angebot Dr. Klein, Stand 25.12. (effektiv 4,05 %)", "quelle_name": "drklein.de", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Bund 10 J. und die aktuelle Inflation konnten nicht frisch belegt werden und fehlen deshalb. Wegen der Feiertage gab es seit Mittwoch keinen Börsenhandel.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "avd-regeln", "titel": "Altersvorsorgedepot: Die wichtigsten Regeln zum Start", "text": ["Das Altersvorsorgedepot startet am 1. Januar 2027 und ist der Nachfolger von Riester. Der Staat zahlt eine Grundzulage von bis zu 540 Euro im Jahr, dafür sind mindestens 120 Euro Eigenbeitrag nötig. Auf die ersten 360 Euro gibt es 50 Cent je Euro, danach 25 Cent je Euro bis 1.800 Euro. Dazu kommen 300 Euro je Kind.", "Eine Beitragsgarantie ist nicht mehr Pflicht, wer will, kann aber ein Produkt mit 80 oder 100 Prozent Beitragserhalt wählen. Im Standarddepot dürfen die Kosten höchstens 1,0 Prozent im Jahr betragen. Gewinne bleiben bis zur Auszahlung steuerfrei, die Auszahlung aus dem geförderten Teil ist voll steuerpflichtig. Riester-Verträge lassen sich ab 1. Januar ins neue Depot übertragen, normale ETF-Depots nicht."], "beratung": "Kunden mit Riester-Vertrag oder Sparplan ansprechen: Wer sicherheitsorientiert ist, braucht eine Garantievariante, wer langfristig denkt, schaut auf Kosten.", "quellen": [{"name": "finanzen.net", "datum": "24.12.2026", "url": "https://finanzen.net/ratgeber/news/altersvorsorgedepot-in-unter-5-minuten-das-musst-du-wissen-24-12-2026-01"}]},
+   {"id": "dax-weihnachten", "titel": "DAX legt vor Weihnachten kräftig zu", "text": ["Der DAX schloss am Mittwoch bei 26.305,62 Punkten, 1,41 Prozent höher. Es war der fünfte Gewinntag in Folge, 39 von 40 Werten stiegen. Der Ölpreis fiel, nachdem Präsident Trump erklärt hatte, vorerst keine neuen Angriffspläne gegen den Iran zu haben. Die US-Kerninflation lag mit 3,4 Prozent etwas höher als erwartet.", "Das Rekordhoch von 27.001,67 Punkten ist rund 2,6 Prozent entfernt. Xetra ist bis Sonntag geschlossen, der nächste Handelstag ist der 28. Dezember. Wegen des dünnen Handels fielen die Bewegungen zuletzt stärker aus."], "beratung": "Zum Jahresende ein guter Anlass, bei Depotkunden langfristige Ziele zu besprechen statt auf einzelne Tage zu schauen.", "quellen": [{"name": "aktiencheck.de", "datum": "23.12.2026", "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-23"}]},
+   {"id": "bauzins-weihnacht", "titel": "Bauzinsen bleiben knapp unter 4 %", "text": ["Der beste Sollzins für zehn Jahre Zinsbindung liegt laut Dr. Klein bei 3,98 Prozent (effektiv 4,05 Prozent). Im Beispiel mit 350.000 Euro Darlehen und 2 Prozent Tilgung beträgt die Monatsrate 1.744 Euro, die Restschuld nach zehn Jahren 264.194 Euro. Die persönlichen Konditionen hängen von Einkommen, Eigenkapital und Objektwert ab."], "beratung": "Mit konkreten Raten rechnen: So wird für Kaufinteressenten greifbar, was ein Zehntel Prozentpunkt ausmacht.", "quellen": [{"name": "drklein.de", "datum": "25.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}]}
+  ]}
+ ],
+ "aufhaenger": [
+  "In einer Woche startet das Altersvorsorgedepot: Wollen wir gemeinsam anschauen, ob es zu Ihrem Riester-Vertrag oder Ihrer Sparrate passt?",
+  "Der DAX hat fünf Gewinntage hinter sich, aber Schwankungen gehören dazu. Passt Ihre Anlage noch zu Ihrem Zeithorizont?"
+ ],
+ "fusszeile": "Zusammengestellt am 25.12.2026. Über die Feiertage gab es nur wenige frische Meldungen, deshalb ist diese Ausgabe kürzer. Keine neuen tecis-Meldungen gefunden."
+}
