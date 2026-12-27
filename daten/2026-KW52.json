@@ -1,0 +1,45 @@
+{
+ "typ": "woche",
+ "datum": "2026-12-27",
+ "kw": "KW 52",
+ "top": [
+  {"titel": "DAX springt auf 26.306 Punkte", "kurz": "Weihnachtsrally: Bis zum letzten Handelstag am 23.12. legte der Index auf die Woche gut 3 % zu und liegt nahe am Rekordhoch von rund 27.000.", "anker": "dax-rally"},
+  {"titel": "Altersvorsorgedepot startet am 1. Januar", "kurz": "Es löst Riester bei Neuverträgen ab; neue Riester-Verträge gibt es nur noch bis 31.12.2026.", "anker": "avd-start"},
+  {"titel": "Neue Rechengrößen für 2027", "kurz": "Mindestlohn 14,60 Euro, Minijob-Grenze 633 Euro, Beitragsbemessungsgrenze Rente 8.850 Euro im Monat.", "anker": "rechengroessen"},
+  {"titel": "EZB-Einlagensatz gilt seit 23.12. mit 2,75 %", "kurz": "Die dritte Zinserhöhung des Jahres ist nun in Kraft.", "anker": "ezb-gilt"},
+  {"titel": "Bauzinsen bleiben bei rund 4 %", "kurz": "Top-Angebote liegen knapp unter, Durchschnittswerte knapp über 4 %.", "anker": "bauzins"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "26.306", "vorher": "25.465", "stand": "Schluss Mi 23.12. (letzter Handelstag der Woche) · +1,41 % am Tag; Vorwert Schluss Fr 18.12.", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-23"},
+  {"name": "EZB-Einlagensatz", "wert": "2,75 %", "vorher": "2,50 %", "stand": "erhöht am 17.12., gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+  {"name": "Bauzins 10 J.", "wert": "3,98 %", "vorher": "3,92 %", "stand": "Sollzins, Top-Angebot Dr. Klein, Stand 25.12. (effektiv 4,05 %)", "quelle_name": "drklein.de", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"},
+  {"name": "Inflation DE", "wert": "2,6 %", "vorher": "2,8 %", "stand": "November, bestätigt", "quelle_name": "Tagesausgabe 24.12.", "quelle_url": "https://www.stuttgarter-nachrichten.de/wirtschaft/altersvorsorge-was-sich-bei-der-rente-2027-alles-aendert-79864809.html"}
+ ],
+ "kennzahlen_hinweis": "MSCI World und Bund 10 J. konnten nicht belegt werden. Da Freitag, 25.12., ein Feiertag war, gilt der DAX-Wert vom letzten Handelstag (23.12.).",
+ "rubriken": [
+  {"titel": "Altersvorsorge & Rente", "meldungen": [
+   {"id": "avd-start", "titel": "Altersvorsorgedepot startet zum 1. Januar 2027", "text": ["Das neue Altersvorsorgedepot ersetzt ab Januar bei Neuverträgen die Riester-Rente. Die Förderung hängt vom eigenen Beitrag ab: 50 Cent je Euro bis 360 Euro, darüber bis 1.800 Euro noch 25 Cent je Euro. Bestehende Riester-Verträge laufen weiter.", "Laut einem Bericht kommen konkrete Anbieter-Produkte teils erst später im Jahr 2027, weil Kosten noch nicht feststehen; zu Details der Auszahlphase weichen Quellen voneinander ab."], "beratung": "Kunden mit Riester-Wunsch noch bis 31.12. informieren, allen anderen Zeit für einen sauberen Produktvergleich geben.", "quellen": [{"name": "cash-online.de", "datum": "12.2026", "url": "https://www.cash-online.de/a/altersvorsorgedepot-2027-das-aendert-sich-nach-dem-ende-der-riester-foerderung-fuer-neuvertraege-733235/"}, {"name": "finanzen.net", "datum": "24.12.2026", "url": "https://finanzen.net/ratgeber/news/altersvorsorgedepot-in-unter-5-minuten-das-musst-du-wissen-24-12-2026-01"}]},
+   {"id": "rechengroessen", "titel": "Rechengrößen 2027: Mindestlohn, Minijob, Beitragsbemessungsgrenze", "text": ["Ab 1.1.2027 steigt der Mindestlohn von 13,90 auf 14,60 Euro, die Minijob-Grenze von 603 auf 633 Euro. Die Beitragsbemessungsgrenze der Rentenversicherung steigt auf 8.850 Euro im Monat, die der Krankenversicherung auf 6.375 Euro; die Versicherungspflichtgrenze auf 84.150 Euro im Jahr.", "Die Rentenbeiträge bleiben bei 18,6 %. Die Rentenerhöhung zum 1. Juli 2027 ist bisher nur eine Prognose. Die Betriebsrente kann künftig auch neben einer gesetzlichen Teilrente vorzeitig bezogen werden."], "beratung": "Für Gutverdiener lohnt der Hinweis: höhere Grenze heißt mehr Sozialabgaben, aber auch mehr Rentenpunkte.", "quellen": [{"name": "cash-online.de", "datum": "22.12.2026", "url": "https://www.cash-online.de/a/was-aendert-sich-2027-bei-mindestlohn-minijob-und-rente-734051/"}]}
+  ]},
+  {"titel": "Geldanlage & Märkte", "meldungen": [
+   {"id": "dax-rally", "titel": "DAX: Weihnachtsrally bis 26.306 Punkte", "text": ["Der DAX schloss vor den Feiertagen am 23.12. bei 26.306 Punkten und damit nahe am Rekord aus dem November (rund 27.000). Auf die verkürzte Woche ergab sich ein Plus von etwa 3,3 %.", "Danach ruhte der Handel über Weihnachten."], "beratung": "Kunden nach einem starken Jahresende daran erinnern, die Aufteilung des Depots zu prüfen, statt Höchstständen hinterherzulaufen.", "quellen": [{"name": "aktiencheck.de", "datum": "23.12.2026", "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-23"}, {"name": "ariva.de (dpa-AFX)", "datum": "23.12.2026", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"}]},
+   {"id": "ezb-gilt", "titel": "EZB-Zinserhöhung gilt seit 23. Dezember", "text": ["Der Einlagensatz liegt seit 23.12. bei 2,75 %. Es ist die dritte Erhöhung in diesem Jahr."], "beratung": "Tages- und Festgeld werden wieder attraktiver; für Kreditnehmer steigen die Kosten tendenziell.", "quellen": [{"name": "cash-online.de", "datum": "17.12.2026", "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"}]}
+  ]},
+  {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+   {"id": "bauzins", "titel": "Bauzinsen bleiben bei rund 4 %", "text": ["Für zehn Jahre Zinsbindung liegt das Top-Angebot bei Dr. Klein am 25.12. bei 3,98 % Sollzins (effektiv 4,05 %). Der Interhyp-Durchschnitt lag am 23.12. bei 4,09 %."], "beratung": "Bei Anschlussfinanzierungen früh vergleichen; Zinsänderungen nach der EZB-Erhöhung im Blick behalten.", "quellen": [{"name": "drklein.de", "datum": "25.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}, {"name": "interhyp.de", "datum": "23.12.2026", "url": "https://www.interhyp.de/zinsen/"}]}
+  ]},
+  {"titel": "Versicherungen", "meldungen": [
+   {"id": "cyber", "titel": "Nach Cyberangriff: Ergo und DKV weiter eingeschränkt", "text": ["Nach dem Vorfall bei Munich Re Anfang Dezember waren die Online-Dienste von Ergo und DKV laut procontra auch eine Woche nach Wiederanlauf der IT noch eingeschränkt."], "beratung": "Bei betroffenen Kunden Erreichbarkeit im Schadenfall klären.", "quellen": [{"name": "procontra", "datum": "12.2026", "url": "https://www.procontra-online.de/ressort/versicherungen"}]}
+  ]},
+  {"titel": "Ausblick auf die neue Woche", "meldungen": [
+   {"id": "ausblick-31", "titel": "Do 31.12.: Letzter Tag für neue Riester-Verträge", "text": ["Neue Riester-Verträge sind nur noch bis zum 31.12.2026 möglich."], "beratung": "Offene Riester-Anträge von Kunden diese Woche abschließen oder bewusst verwerfen.", "quellen": [{"name": "aktiencheck.de", "datum": "18.12.2026", "url": "https://aktiencheck.de/artikel/aenderungen-2027-anleger-sparer-altersvorsorgedepot-fruehstart-rente"}]},
+   {"id": "ausblick-01", "titel": "Fr 01.01.2027: Altersvorsorgedepot, Frühstart-Rente und neue Rechengrößen", "text": ["Zum Jahreswechsel startet das Altersvorsorgedepot; Kinder sollen über die Frühstart-Rente zwölf Jahre lang zehn Euro im Monat vom Staat erhalten. Zugleich gelten die neuen Rechengrößen."], "beratung": "Kurzen Jahreswechsel-Check anbieten: Beiträge, Grenzen, Förderung.", "quellen": [{"name": "cash-online.de", "datum": "22.12.2026", "url": "https://www.cash-online.de/a/was-aendert-sich-2027-bei-mindestlohn-minijob-und-rente-734051/"}, {"name": "aktiencheck.de", "datum": "18.12.2026", "url": "https://aktiencheck.de/artikel/aenderungen-2027-anleger-sparer-altersvorsorgedepot-fruehstart-rente"}]}
+  ]}
+ ],
+ "aufhaenger": [
+  "Riester läuft Ende des Jahres für Neuverträge aus – was heißt das für Ihren Vertrag und Ihre Pläne?",
+  "Der DAX steht nahe am Rekordhoch: Passt Ihre Aufteilung im Depot noch zu Ihrem Ziel?",
+  "Zinsen bleiben bei etwa 4 %: Wann läuft Ihre Baufinanzierung aus, und wie sieht Ihre Anschlussplanung aus?"
+ ],
+ "fusszeile": "Zusammengestellt am 27.12.2026."
+}
