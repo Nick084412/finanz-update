@@ -1,0 +1,29 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-28",
+ "top": [
+  {"titel": "Kurze Börsenwoche zum Jahresende", "kurz": "Nur zweieinhalb Handelstage, am Silvestertag um 14 Uhr ist Schluss; Analysten halten ein Rekordhoch für möglich.", "anker": "dax-woche"},
+  {"titel": "DAX startet von 26.306 Punkten", "kurz": "Wichtige Marke nach unten: 26.150. Der Rekord liegt bei 27.002.", "anker": "dax-montag"},
+  {"titel": "Bauzinsen stabil bei rund 4 %", "kurz": "Zehnjährige Top-Konditionen liegen bei 4,05 % effektiv; Experten erwarten bis Sommer 2027 4,0 bis 4,5 %.", "anker": "bauzins-jahresende"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "26.306", "stand": "Schluss Mi 23.12. · +1,41 % (seither kein Handel)", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-am-montag-5-dinge-vor-xetra-start-28-12-2026"},
+  {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "erhöht am 17.12., gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+  {"name": "Bauzins 10 J.", "wert": "3,98 %", "stand": "Sollzins, Top-Angebot Dr. Klein, Stand 28.12. (effektiv 4,05 %)", "quelle_name": "drklein.de", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Bund 10 J. und aktuelle Inflation konnten nicht frisch belegt werden und fehlen deshalb. Der DAX-Wert ist der letzte Schlusskurs vor dem heutigen Handelsstart.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "dax-woche", "titel": "Letzte Börsenwoche des Jahres ist kurz und ruhig", "text": ["Die Woche hat nur zweieinhalb Handelstage: Am Mittwoch, 30. Dezember, wird in Deutschland nur bis 14 Uhr gehandelt. Das Protokoll der US-Notenbank erscheint am Mittwochabend nach Börsenschluss.", "Analysten rechnen damit, dass die Weihnachtsrally weiterläuft, auch wenn US-Aktien zuletzt schwächer waren. Ein Marktbeobachter sieht den DAX bei 27.000 Punkten, knapp über dem Rekordhoch von Mitte November. Wegen des dünnen Handels können die Kurse stärker ausschlagen als sonst. Für das neue Jahr nennen Fachleute unter anderem Inflation, mögliche Zinserhöhungen und die Frage, ob sich die KI-Investitionen auszahlen, als Unsicherheiten."], "beratung": "Zum Jahreswechsel Depotkunden kurz an den langen Zeithorizont erinnern: Einzelne Tage oder Wochen sollten die Anlagestrategie nicht bestimmen.", "quellen": [{"name": "finanzen.net (dpa-AFX)", "datum": "28.12.2026", "url": "https://www.finanzen.net/nachricht/aktien/wochenausblick-dax-koennte-im-ruhigen-handel-richtung-rekordhoch-laufen-16134357"}]},
+   {"id": "dax-montag", "titel": "DAX startet von 26.306 Punkten in die Woche", "text": ["Der letzte Schlusskurs lag bei 26.305,62 Punkten. Der US-Index S&P 500 lag seither 1,4 Prozent höher, ein Teil davon ist laut Artikel schon eingepreist. Als Unterstützung gilt 26.150 Punkte, die erste Hürde nach oben liegt bei 26.420.", "Brent-Öl kostet rund 91 Dollar, die Lage um die Straße von Hormus bleibt ein Risiko für den Ölpreis. London ist am Montag geschlossen, was den Handel in Frankfurt zusätzlich ausdünnen kann. In den letzten zehn Jahren ging der DAX am ersten Handelstag nach Weihnachten achtmal im Plus aus der Sitzung, meist nur knapp."], "beratung": "Wer nach den Kursgewinnen fragt, ob er jetzt kaufen oder verkaufen soll: auf den Sparplan und das persönliche Ziel verweisen statt auf den Tageskurs.", "quellen": [{"name": "aktiencheck.de", "datum": "27.12.2026", "url": "https://aktiencheck.de/artikel/dax-am-montag-5-dinge-vor-xetra-start-28-12-2026"}]}
+  ]},
+  {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+   {"id": "bauzins-jahresende", "titel": "Bauzinsen halten sich bei rund 4 Prozent", "text": ["Laut Vermittler Dr. Klein liegen die besten Zinsen für zehn Jahre Zinsbindung bei 3,98 Prozent Sollzins, effektiv 4,05 Prozent. Für fünf Jahre sind es etwa 4,12 Prozent, für 30 Jahre etwa 4,59 Prozent (jeweils effektiv).", "Nach dem Höchststand Anfang Oktober haben sich die Zinsen auf hohem Niveau eingependelt, etwa 0,7 Prozentpunkte über dem Stand von Juli. Die Experten des Vermittlers erwarten bis Sommer 2027 für zehnjährige Darlehen 4,0 bis 4,5 Prozent. Die Seite ist Werbematerial eines Vermittlers, die Prognose ist also keine neutrale Einschätzung."], "beratung": "Mit dem Beispiel 350.000 Euro und 2 Prozent Tilgung (rund 1.744 Euro Monatsrate) rechnen und zeigen, was eine längere oder kürzere Zinsbindung kostet.", "quellen": [{"name": "Dr. Klein", "datum": "28.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}]}
+  ]}
+ ],
+ "aufhaenger": [
+  "Zum Jahreswechsel lohnt ein kurzer Blick auf Ihre Anlage: Passen Aufteilung und Sparrate noch zu Ihren Zielen für 2027?",
+  "Die Bauzinsen liegen seit Wochen bei rund 4 Prozent. Soll ich Ihnen einmal durchrechnen, was das für Ihre Monatsrate bedeutet?"
+ ],
+ "fusszeile": "Zusammengestellt am 28.12.2026. Zwischen den Feiertagen gab es nur wenige frische Meldungen, deshalb ist diese Ausgabe kurz (nur Meldungen der letzten drei Tage). Keine neuen tecis-Meldungen gefunden. Hinweis: Das Altersvorsorgedepot startet am 1. Januar, siehe Ausgabe vom 25.12. und Wochenüberblick KW 52."
+}
