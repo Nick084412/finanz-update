@@ -1,0 +1,29 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-29",
+ "top": [
+  {"titel": "DAX schloss am Montag bei 26.455 Punkten", "kurz": "Sechster Gewinntag in Folge; heute zeigt sich die Vorbörse leicht im Plus.", "anker": "dax-dienstag"},
+  {"titel": "Zum Jahreswechsel bleiben politische Risiken", "kurz": "Ein US-Gesetz zu Chip-Exporten soll am 1. Januar in Kraft treten, China kündigte Gegenmaßnahmen an.", "anker": "risiken-jahreswechsel"},
+  {"titel": "Bauzinsen weiter bei gut 4 Prozent", "kurz": "Zehnjährige Top-Konditionen: 3,97 % Sollzins, 4,07 % effektiv.", "anker": "bauzins-29-12"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "26.455", "stand": "Schluss Mo 28.12. · +0,57 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-prognose-morgen-29-12-2026-nacht"},
+  {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "erhöht am 17.12., gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+  {"name": "Bauzins 10 J.", "wert": "3,97 %", "stand": "Sollzins, Top-Angebot Dr. Klein, Stand 29.12. (effektiv 4,07 %)", "quelle_name": "drklein.de", "quelle_url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Bund 10 J. und aktuelle Inflation konnten nicht frisch belegt werden und fehlen deshalb. Der EZB-Wert stammt aus der Vorwoche.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "dax-dienstag", "titel": "DAX: sechster Gewinntag, leichter Rückenwind aus Asien", "text": ["Der DAX schloss am Montag bei 26.454,58 Punkten und lag damit über der Marke von 26.420. Vor dem Handelsstart zeigte sich die Vorbörse mit rund 26.496 Punkten leicht im Plus. In Asien erholten sich Chipwerte, etwa SK hynix mit rund 3 Prozent Plus; die US-Terminmärkte bewegten sich kaum.", "Heute ist der letzte volle Handelstag des Jahres, am Mittwoch wird nur bis 14 Uhr gehandelt. Ein Schluss unter dem Montagstief von 26.308 würde den Ausbruch nach oben laut Analyse wieder in Frage stellen."], "beratung": "Zum Jahresende fragen Kunden oft nach dem Jahresergebnis ihres Depots: Ein ruhiger Blick auf den langfristigen Verlauf hilft mehr als der Tageskurs.", "quellen": [{"name": "aktiencheck.de", "datum": "29.12.2026", "url": "https://aktiencheck.de/artikel/dax-prognose-morgen-29-12-2026-nacht"}]},
+   {"id": "risiken-jahreswechsel", "titel": "Politische Risiken zum Jahreswechsel", "text": ["Laut Marktbericht soll am 1. Januar ein US-Gesetz zu Chip-Exporten in Kraft treten; China hat Gegenmaßnahmen angekündigt. Auch der Konflikt um Kuba ist ungelöst. Der Ölpreis blieb dabei ruhig, die US-Sorte WTI kostete rund 80 Dollar."], "beratung": "Wer wegen der Nachrichtenlage unsicher ist: Mit einem breit gestreuten Fonds und regelmäßigem Sparplan sind solche Ereignisse eingeplant.", "quellen": [{"name": "aktiencheck.de", "datum": "29.12.2026", "url": "https://aktiencheck.de/artikel/dax-prognose-morgen-29-12-2026-nacht"}]}
+  ]},
+  {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+   {"id": "bauzins-29-12", "titel": "Bauzinsen: zehn Jahre Zinsbindung bei 3,97 Prozent", "text": ["Laut Vermittler Dr. Klein liegen die Top-Zinsen aktuell bei 4,07 Prozent effektiv für 5 Jahre, 4,07 Prozent für 10 Jahre und 4,25 Prozent für 15 Jahre (Sollzinsen 4,07, 3,97 und 4,15 Prozent). Grundlage ist ein Darlehen von 350.000 Euro. Einige Angaben auf der Seite stammen noch vom 18.12., die Werte sind ohne Gewähr und stammen von einem Vermittler."], "beratung": "Zeigen, dass 5, 10 und 15 Jahre Zinsbindung kaum auseinanderliegen: Die längere Planungssicherheit kostet derzeit wenig Aufschlag.", "quellen": [{"name": "Dr. Klein", "datum": "29.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}]}
+  ]}
+ ],
+ "aufhaenger": [
+  "Zum Jahresende lohnt ein kurzer Check: Passen Sparrate und Aufteilung Ihrer Anlage noch zu Ihren Zielen für 2027?",
+  "Die Bauzinsen sind für 5, 10 und 15 Jahre fast gleich hoch. Soll ich durchrechnen, was eine längere Zinsbindung für Ihre Rate bedeutet?"
+ ],
+ "fusszeile": "Zusammengestellt am 29.12.2026. Zwischen den Feiertagen gab es nur wenige frische Meldungen, deshalb ist diese Ausgabe kurz (nur Meldungen der letzten drei Tage). Keine neuen tecis-Meldungen gefunden. Hinweis: Das Altersvorsorgedepot startet am 1. Januar, siehe Ausgabe vom 25.12. und Wochenüberblick KW 52."
+}
