@@ -1,0 +1,26 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-30",
+ "top": [
+  {"titel": "Naturgefahren kosten Versicherer 4,2 Mrd. Euro", "kurz": "Der GDV rechnet für 2026 mit doppelt so hohen Schäden wie im Vorjahr, vor allem durch Hagel im Sommer.", "anker": "naturgefahren-2026"},
+  {"titel": "Altersvorsorgedepot: Staatliches Angebot wohl nicht 2027", "kurz": "Ein Broker-Chef erwartet den Start in drei Wellen und zweifelt an einem staatlichen Standarddepot.", "anker": "avd-zweifel"},
+  {"titel": "DAX: siebter Gewinntag in Folge", "kurz": "Schluss bei 26.494 Punkten, heute ist der letzte Handelstag des Jahres.", "anker": "dax-mittwoch"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "26.494", "stand": "Schluss Di 29.12. · +0,15 %", "quelle_name": "aktiencheck.de", "quelle_url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-29"},
+  {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "erhöht am 17.12., gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Bauzins, Inflation und Bund 10 J. konnten heute nicht frisch belegt werden und fehlen deshalb. Der EZB-Wert stammt von Mitte Dezember.",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "naturgefahren-2026", "titel": "Naturgefahren: 4,2 Milliarden Euro Schäden 2026", "text": ["Laut ersten Schätzungen des GDV zahlten die Versicherer 2026 rund 4,2 Milliarden Euro für Naturgefahren, nach etwa 2 Milliarden im Vorjahr. Hagel und Sturm verursachten über 2 Milliarden Euro, Starkregen und Überschwemmung etwa 700 Millionen. Die Kfz-Versicherer zahlten rund 1,5 Milliarden Euro, vor allem wegen Hagel im Juli und August, besonders in Niedersachsen und Rheinland-Pfalz.", "Trotzdem war 2026 laut GDV ein unterdurchschnittliches Schadenjahr. Der Verband erwartet, dass sich die Schäden bis 2050 verdoppeln, und fordert mehr Vorbeugung beim Bauen."], "beratung": "Guter Anlass, bei Hausbesitzern die Elementarschadenversicherung anzusprechen und zu prüfen, ob sie im Vertrag eingeschlossen ist.", "quellen": [{"name": "onvista / Reuters", "datum": "29.12.2026", "url": "https://onvista.de/news/2026/12-29-deutsche-versicherer-zahlen-4-2-mrd-euro-fuer-naturkatastrophen-0-20-26597932"}]},
+   {"id": "avd-zweifel", "titel": "Altersvorsorgedepot: Zweifel am staatlichen Angebot", "text": ["Smartbroker senkte seine Prognose für Neukunden dieses Jahr von 100.000 auf 55.000, die Nachfrage nach den neuen Depots ist bisher schwach. Der Firmenchef erwartet drei Wellen: zuerst Bestandskunden bei ihrem Broker, dann Riester-Sparer vor allem nach dem ersten Quartal 2027, zuletzt Unentschlossene Ende 2027.", "Einen Wechsel aus Riester hält er für weitgehend kostenfrei (höchstens 150 Euro je Anbieter, der alte Anbieter darf nur bei Verträgen unter fünf Jahren berechnen). Ein staatliches Standarddepot erwartet er 2027 nicht, weil dafür eine EU-weite Ausschreibung nötig wäre. Das ist die Einschätzung eines Anbieters."], "beratung": "Kunden mit Riester-Vertrag müssen nichts überstürzen: In Ruhe Kosten und Förderung vergleichen, bevor gewechselt wird.", "quellen": [{"name": "BÖRSE ONLINE", "datum": "29.12.2026", "url": "https://www.boerse-online.de/nachrichten/fonds/broker-vorstand-prophezeit-kein-staatliches-altersvorsorgedepot-in-2027-20480247.html"}]},
+   {"id": "dax-mittwoch", "titel": "DAX schließt zum siebten Mal in Folge im Plus", "text": ["Der DAX schloss am Dienstag laut mehreren Berichten bei 26.493,64 Punkten (+0,15 %), dem höchsten Stand seit Mitte November. Der Handel war dünn, die Jahresendrally verlief langsam. Seit Jahresbeginn liegt der Index gut 8 % im Plus. Heute ist der letzte Handelstag des Jahres, am 31.12. gibt es keinen Xetra-Handel."], "beratung": "Für das Jahresgespräch: Der langfristige Verlauf zählt mehr als einzelne Handelstage, ein Blick auf das Depot seit Start ist aussagekräftiger.", "quellen": [{"name": "aktiencheck.de", "datum": "29.12.2026", "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-29"}]}
+  ]}
+ ],
+ "aufhaenger": [
+  "Nach dem Hagelsommer: Haben Sie für Ihr Haus eine Elementarschadenversicherung, und ist sie auf dem aktuellen Stand?",
+  "Ihren Riester-Vertrag können Sie behalten. Wenn Sie wollen, rechne ich in Ruhe durch, ob ein Wechsel ins Altersvorsorgedepot für Sie Sinn ergibt."
+ ],
+ "fusszeile": "Zusammengestellt am 30.12.2026. Zwischen den Feiertagen gab es nur wenige frische Fachmeldungen, deshalb ist diese Ausgabe kurz. Keine neuen tecis-Meldungen gefunden."
+}
