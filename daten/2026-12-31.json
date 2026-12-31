@@ -1,0 +1,32 @@
+{
+ "typ": "tag",
+ "datum": "2026-12-31",
+ "top": [
+  {"titel": "DAX beendet 2026 mit Plus von rund 8,5 %", "kurz": "Schlussstand 26.585 Punkte, gut 1,5 % unter dem Rekord vom November.", "anker": "dax-jahresschluss"},
+  {"titel": "Heute letzter Tag für neue Riester-Verträge", "kurz": "Ab morgen startet das Altersvorsorgedepot; Bestandsverträge laufen weiter.", "anker": "riester-ende"},
+  {"titel": "Frühstart-Rente: Start 2027, Anbieter noch unklar", "kurz": "Zehn Euro im Monat vom Staat für Kinder, aber konkrete Depots sind oft nur angekündigt.", "anker": "fruehstart"}
+ ],
+ "kennzahlen": [
+  {"name": "DAX", "wert": "26.585", "stand": "Schluss 30.12. · +0,4 %", "quelle_name": "onvista", "quelle_url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"},
+  {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+  {"name": "Bauzins 10 J.", "wert": "4,02 %", "stand": "effektiv, Mittel zweier Anbieter, Stand 29.12.", "quelle_name": "rohnerimmobilien.de", "quelle_url": "https://rohnerimmobilien.de/bauzinsen/"}
+ ],
+ "kennzahlen_hinweis": "MSCI World, Inflation DE und Bund 10 J. konnten heute nicht frisch belegt werden. Bauzinsen unterscheiden sich je nach Quelle (etwa 3,9 bis 4,3 %).",
+ "rubriken": [
+  {"titel": "Das Wichtigste heute", "meldungen": [
+   {"id": "dax-jahresschluss", "titel": "DAX: Jahresplus von rund 8,5 %", "text": ["Der DAX schloss am letzten Handelstag des Jahres (30.12.) bei 26.585 Punkten, 0,4 % im Plus. Es war der siebte oder achte Gewinntag in Folge (die Quellen zählen unterschiedlich); der Großteil des Jahresgewinns kam erst in den letzten Handelstagen zusammen.", "Ein Analyst mahnt zur Vorsicht, da die Handelsumsätze zuletzt sehr niedrig waren. Am Geldmarkt werden für 2027 mindestens zwei weitere Zinserhöhungen erwartet."], "beratung": "Jahresrückblick nutzen: Wie hat sich das Depot des Kunden gegenüber dem Markt entwickelt, und passt die Aufteilung noch?", "quellen": [{"name": "onvista", "datum": "30.12.2026", "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"}, {"name": "aktiencheck.de", "datum": "30.12.2026", "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"}]},
+   {"id": "riester-ende", "titel": "Riester-Neuabschlüsse enden heute, Altersvorsorgedepot startet morgen", "text": ["Neue Riester-Verträge sind nur noch bis zum 31.12.2026 möglich. Ab 1. Januar 2027 gilt das Altersvorsorgedepot; bestehende Riester-Verträge laufen weiter und können nach Berichten auch übertragen werden.", "Zu Details wie der Höhe der Zulage widersprechen sich Quellen. Die Verbraucherseite rät laut Berichten, nichts zu überstürzen und abzuwarten, bis sich Produkte vergleichen lassen."], "beratung": "Kunden mit Bestandsvertrag beruhigen: nichts ist akut, ein Wechsel sollte erst nach Produktvergleich geprüft werden.", "quellen": [{"name": "test.de", "datum": "12.2026", "url": "https://www.test.de/Altersvorsorgedepot-4910361-0/"}, {"name": "cash-online.de", "datum": "12.2026", "url": "https://www.cash-online.de/a/altersvorsorgedepot-statt-riester-diese-regeln-gelten-ab-2027-733024/"}]}
+  ]},
+  {"titel": "Altersvorsorge & Rente", "meldungen": [
+   {"id": "fruehstart", "titel": "Frühstart-Rente: beschlossen, Anbieter noch nicht klar", "text": ["Der Bundesrat hat der Frühstart-Rente am 20. November zugestimmt. Kinder ab sechs Jahren (Jahrgang 2020 oder später) sollen vom Staat zehn Euro im Monat in ein Altersvorsorgedepot bekommen. Ohne eigenes Depot der Eltern wird das Geld gesammelt vom Bund angelegt.", "Anbieter dürfen erst nach Zertifizierung verkaufen; viele aktuell beworbene Depots sind laut Berichten nur Vormerklisten, Angaben zu Kosten und Start sind widersprüchlich."], "beratung": "Eltern jetzt informieren, aber vor konkreten Produktempfehlungen die Zertifizierung und echten Kosten abwarten.", "quellen": [{"name": "cash-online.de", "datum": "11.2026", "url": "https://www.cash-online.de/a/fruehstartrente-beschlossen-altersvorsorgedepot-2027-startet-fuer-kinder-731128/"}, {"name": "finanztip.de", "datum": "12.2026", "url": "https://www.finanztip.de/altersvorsorge/fruehstart-rente/"}]}
+  ]},
+  {"titel": "Baufinanzierung & Immobilien", "meldungen": [
+   {"id": "bauzins-jahresende", "titel": "Bauzinsen zum Jahresende bei rund 4 %", "text": ["Für zehn Jahre Zinsbindung nennt ein Vergleich 4,02 % effektiv (Stand 29.12.). Andere Quellen liegen zwischen etwa 3,9 und 4,3 %, je nach Anbieter und Beleihung. Experten erwarten kurzfristig weitgehend stabile Zinsen."], "beratung": "Bei auslaufenden Zinsbindungen Angebote verschiedener Anbieter vergleichen lassen; die Spanne ist spürbar.", "quellen": [{"name": "rohnerimmobilien.de", "datum": "29.12.2026", "url": "https://rohnerimmobilien.de/bauzinsen/"}, {"name": "Allianz", "datum": "12.2026", "url": "https://www.allianz.de/recht-und-eigentum/baufinanzierung/zinsen/"}]}
+  ]}
+ ],
+ "aufhaenger": [
+  "Zum Jahreswechsel lohnt ein Blick aufs Depot: Hat sich die Aufteilung durch die Kursgewinne verschoben?",
+  "Ab morgen gibt es das Altersvorsorgedepot, Ihr Riester-Vertrag läuft aber normal weiter. Wollen wir in Ruhe vergleichen, sobald die ersten Produkte da sind?"
+ ],
+ "fusszeile": "Zusammengestellt am 31.12.2026. Zum Jahreswechsel gab es wenige frische Fachpresse-Meldungen; keine neuen tecis-Meldungen gefunden."
+}
