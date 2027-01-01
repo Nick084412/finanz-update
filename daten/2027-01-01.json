@@ -1,0 +1,42 @@
+{
+  "typ": "tag",
+  "datum": "2027-01-01",
+  "top": [
+    {"titel": "Altersvorsorgedepot startet heute", "kurz": "Bis zu 540 Euro Zulage im Jahr, Kostendeckel von 1 % beim Standarddepot.", "anker": "avd-start"},
+    {"titel": "Riester: Bestand läuft weiter", "kurz": "Neue Verträge nach altem Modell gibt es nicht mehr, alte werden nicht automatisch umgestellt.", "anker": "riester-bestand"},
+    {"titel": "DAX 2026: Tief im März, Rally zum Schluss", "kurz": "Ohne die letzten acht Handelstage wäre das Jahr nur bei rund +1,4 % gelandet.", "anker": "dax-rueckblick"}
+  ],
+  "kennzahlen": [
+    {"name": "DAX", "wert": "26.585", "stand": "Schluss 30.12. (letzter Handelstag 2026) · +0,4 %", "quelle_name": "onvista", "quelle_url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"},
+    {"name": "EZB-Einlagensatz", "wert": "2,75 %", "stand": "gilt seit 23.12.", "quelle_name": "cash-online.de", "quelle_url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+    {"name": "Bauzins 10 J.", "wert": "4,02 %", "stand": "effektiv, Mittel zweier Anbieter, Stand 29.12.", "quelle_name": "rohnerimmobilien.de", "quelle_url": "https://rohnerimmobilien.de/bauzinsen/"},
+    {"name": "Inflation DE", "wert": "2,6 %", "stand": "November 2026; Dezember-Schätzung noch offen", "quelle_name": "headtopics", "quelle_url": "https://de.headtopics.com/news/inflationsrate-sinkt-auf-2-6-prozent-energie-bleibt-9-6-90667760"}
+  ],
+  "kennzahlen_hinweis": "MSCI World und Bund 10 J. fehlen: Am Neujahrstag sind die Börsen geschlossen, ein belegter Wert mit Datum war nicht zu finden.",
+  "rubriken": [
+    {"titel": "Das Wichtigste heute", "meldungen": [
+      {"id": "avd-start", "titel": "Altersvorsorgedepot startet heute", "text": [
+        "Seit dem 1. Januar gibt es das staatlich geförderte Altersvorsorgedepot. Es kann in Fonds und ETFs investieren, auch ohne Kapitalgarantie. Garantieprodukte bleiben möglich. Jeder Anbieter soll ein günstiges Standardprodukt haben, dessen Kosten auf 1,0 % im Jahr begrenzt sind.",
+        "Der Staat zahlt 50 Cent je Euro bis 360 Euro Eigenbeitrag und 25 Cent je Euro bis 1.800 Euro. Das ergibt bis zu 540 Euro Zulage im Jahr. Unter 25 Jahren gibt es einmalig 200 Euro Berufseinsteigerbonus, für Kinder 300 Euro Zulage jährlich schon ab 25 Euro Sparbeitrag im Monat."
+      ], "beratung": "Jetzt ist der Moment, Kunden mit Kindern und junge Berufseinsteiger gezielt auf die Zulagen anzusprechen und Kosten sowie Risiko ehrlich einzuordnen.",
+       "quellen": [{"name": "Bundesregierung", "datum": "30.12.2026", "url": "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"}]},
+      {"id": "riester-bestand", "titel": "Riester: Bestand läuft weiter, Neuabschluss nicht mehr", "text": [
+        "Bestehende Riester-Verträge laufen weiter. Sie werden nicht automatisch gekündigt oder in ein Altersvorsorgedepot umgewandelt. Neue Verträge nach dem alten Riester-Modell kann es seit heute nicht mehr geben."
+      ], "beratung": "Riester-Kunden brauchen keine Panik, aber einen Check: Was lohnt sich zu behalten, und was lohnt einen Wechsel? Das sollte man vor einer Umstellung sauber prüfen.",
+       "quellen": [{"name": "Bundesregierung", "datum": "30.12.2026", "url": "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"}]},
+      {"id": "dax-rueckblick", "titel": "DAX 2026: Tief im März, Rekord im November, Rally zum Schluss", "text": [
+        "Der DAX schloss das Jahr am 30. Dezember bei 26.585 Punkten, rund 8,6 % im Plus. Der tiefste Schlussstand lag am 27. März bei 22.300 Punkten, im November folgte ein Rekord über 27.000.",
+        "Ohne die letzten acht Handelstage wäre 2026 laut Aktiencheck nur etwa 1,4 % im Plus gelandet. Bester Wert war Bayer (+50,6 %), schwächster Rheinmetall (−44,7 %)."
+      ], "beratung": "Gutes Beispiel für Kunden, wie stark ein Jahr schwanken kann und warum regelmäßiges Sparen besser hilft als Markt-Timing.",
+       "quellen": [{"name": "aktiencheck.de", "datum": "31.12.2026", "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"}, {"name": "cash.ch", "datum": "30.12.2026", "url": "https://www.cash.ch/news/top-news/dax-beendet-2026-mit-jahresplus-von-85-prozent-995570"}]}
+    ]},
+    {"titel": "Altersvorsorge & Rente", "meldungen": [
+      {"id": "fruehstart-2027", "titel": "Frühstart-Rente: zehn Euro im Monat für Kinder", "text": [
+        "Für Kinder ab Geburtsjahrgang 2020 legt der Staat monatlich zehn Euro pro Kind an. Das gilt laut Bundesregierung ab dem Start 2027."
+      ], "beratung": "Eltern können die zehn Euro mit eigenen Einzahlungen und der Kinderzulage im Altersvorsorgedepot zu einem Gesamtkonzept verbinden.",
+       "quellen": [{"name": "Bundesregierung", "datum": "30.12.2026", "url": "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"}]}
+    ]}
+  ],
+  "aufhaenger": ["Seit heute gibt es das Altersvorsorgedepot. Wenn Sie 360 Euro im Jahr einzahlen, legt der Staat 180 Euro dazu. Sollen wir uns anschauen, was das für Sie und Ihre Kinder bedeutet?"],
+  "fusszeile": "Zusammengestellt am 01.01.2027. Am Neujahrstag gab es kaum frische Fachpresse-Meldungen, daher nur wenige, geprüfte Meldungen; keine neuen tecis-Meldungen gefunden."
+}
